@@ -1,8 +1,6 @@
  -- noqa: Should accept a string instead of a integer
     
     
-    
-        create transient table analytics.dbt_malder.raw_clients (CLIENT_ID number(38,0),ADVISOR_ID number(38,0),CLIENT_NAME varchar(100),CLIENT_TYPE varchar(100),REGION varchar(100),WEALTH_SEGMENT varchar(100),RISK_TOLERANCE varchar(100),CLIENT_STATUS varchar(100))
     ;
     -- dbt seed --
     

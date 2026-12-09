@@ -1,44 +1,146 @@
 version: 2
 models:
-- name: dim_advisors
-  description: One row per advisors; current synthetic reference attributes.
-  columns:
-  - name: advisor_id
-    data_tests:
-    - not_null
-    - unique
-- name: dim_clients
-  description: One row per clients; current synthetic reference attributes.
-  columns:
-  - name: client_id
-    data_tests:
-    - not_null
-    - unique
-- name: dim_accounts
-  description: One row per accounts; current synthetic reference attributes.
-  columns:
-  - name: account_id
-    data_tests:
-    - not_null
-    - unique
-- name: dim_portfolios
-  description: One row per portfolios; current synthetic reference attributes.
-  columns:
-  - name: portfolio_id
-    data_tests:
-    - not_null
-    - unique
-- name: dim_securities
-  description: One row per securities; current synthetic reference attributes.
-  columns:
-  - name: security_id
-    data_tests:
-    - not_null
-    - unique
-- name: dim_benchmarks
-  description: One row per benchmarks; current synthetic reference attributes.
-  columns:
-  - name: benchmark_id
-    data_tests:
-    - not_null
-    - unique
+  - name: dim_advisors
+    description: One row per advisors; current synthetic reference attributes. Current advisors reference attributes for grouping investment metrics.
+    columns:
+      - name: advisor_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: advisor
+      - name: advisor_name
+        dimension:
+          type: categorical
+      - name: region
+        dimension:
+          type: categorical
+      - name: team
+        dimension:
+          type: categorical
+    semantic_model:
+      enabled: true
+      name: dim_advisors
+  - name: dim_clients
+    description: One row per clients; current synthetic reference attributes. Current clients reference attributes for grouping investment metrics.
+    columns:
+      - name: client_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: client
+      - name: client_name
+        dimension:
+          type: categorical
+      - name: client_type
+        dimension:
+          type: categorical
+      - name: region
+        dimension:
+          type: categorical
+      - name: wealth_segment
+        dimension:
+          type: categorical
+      - name: risk_tolerance
+        dimension:
+          type: categorical
+      - name: client_status
+        dimension:
+          type: categorical
+    semantic_model:
+      enabled: true
+      name: dim_clients
+  - name: dim_accounts
+    description: One row per accounts; current synthetic reference attributes. Current accounts reference attributes for grouping investment metrics.
+    columns:
+      - name: account_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: account
+      - name: account_type
+        dimension:
+          type: categorical
+      - name: tax_status
+        dimension:
+          type: categorical
+      - name: account_status
+        dimension:
+          type: categorical
+    semantic_model:
+      enabled: true
+      name: dim_accounts
+  - name: dim_portfolios
+    description: One row per portfolios; current synthetic reference attributes. Current portfolios reference attributes for grouping investment metrics.
+    columns:
+      - name: portfolio_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: portfolio
+      - name: portfolio_name
+        dimension:
+          type: categorical
+      - name: investment_strategy
+        dimension:
+          type: categorical
+      - name: currency
+        dimension:
+          type: categorical
+    semantic_model:
+      enabled: true
+      name: dim_portfolios
+  - name: dim_securities
+    description: One row per securities; current synthetic reference attributes. Current securities reference attributes for grouping investment metrics.
+    columns:
+      - name: security_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: security
+      - name: ticker
+        dimension:
+          type: categorical
+      - name: security_name
+        dimension:
+          type: categorical
+      - name: asset_class
+        dimension:
+          type: categorical
+      - name: sector
+        dimension:
+          type: categorical
+      - name: geography
+        dimension:
+          type: categorical
+    semantic_model:
+      enabled: true
+      name: dim_securities
+  - name: dim_benchmarks
+    description: One row per benchmarks; current synthetic reference attributes. Current benchmarks reference attributes for grouping investment metrics.
+    columns:
+      - name: benchmark_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: benchmark
+      - name: benchmark_name
+        dimension:
+          type: categorical
+      - name: benchmark_category
+        dimension:
+          type: categorical
+    semantic_model:
+      enabled: true
+      name: dim_benchmarks

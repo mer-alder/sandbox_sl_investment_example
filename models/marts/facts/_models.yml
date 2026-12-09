@@ -1,254 +1,653 @@
 version: 2
 models:
-- name: fct_trades
-  description: 'Trades fact with conformed portfolio ownership keys; grain: trade_id.'
-  columns:
-  - name: trade_id
-    data_tests:
-    - not_null
-    - unique
-  - name: portfolio_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_portfolios')
-          field: portfolio_id
-  - name: account_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_accounts')
-          field: account_id
-  - name: client_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_clients')
-          field: client_id
-  - name: advisor_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_advisors')
-          field: advisor_id
-  - name: benchmark_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_benchmarks')
-          field: benchmark_id
-  - name: security_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_securities')
-          field: security_id
-- name: fct_positions
-  description: 'Positions fact with conformed portfolio ownership keys; grain: positions_id.'
-  columns:
-  - name: positions_id
-    data_tests:
-    - not_null
-    - unique
-  - name: portfolio_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_portfolios')
-          field: portfolio_id
-  - name: account_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_accounts')
-          field: account_id
-  - name: client_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_clients')
-          field: client_id
-  - name: advisor_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_advisors')
-          field: advisor_id
-  - name: benchmark_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_benchmarks')
-          field: benchmark_id
-  - name: security_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_securities')
-          field: security_id
-- name: fct_portfolio_daily
-  description: 'Portfolio daily fact with conformed portfolio ownership keys; grain: portfolio_daily_id.'
-  columns:
-  - name: portfolio_daily_id
-    data_tests:
-    - not_null
-    - unique
-  - name: portfolio_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_portfolios')
-          field: portfolio_id
-  - name: account_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_accounts')
-          field: account_id
-  - name: client_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_clients')
-          field: client_id
-  - name: advisor_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_advisors')
-          field: advisor_id
-  - name: benchmark_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_benchmarks')
-          field: benchmark_id
-- name: fct_cash_flows
-  description: 'Cash flows fact with conformed portfolio ownership keys; grain: cash_flow_id.'
-  columns:
-  - name: cash_flow_id
-    data_tests:
-    - not_null
-    - unique
-  - name: portfolio_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_portfolios')
-          field: portfolio_id
-  - name: account_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_accounts')
-          field: account_id
-  - name: client_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_clients')
-          field: client_id
-  - name: advisor_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_advisors')
-          field: advisor_id
-  - name: benchmark_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_benchmarks')
-          field: benchmark_id
-- name: fct_management_fees
-  description: 'Management fees fact with conformed portfolio ownership keys; grain: fee_id.'
-  columns:
-  - name: fee_id
-    data_tests:
-    - not_null
-    - unique
-  - name: portfolio_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_portfolios')
-          field: portfolio_id
-  - name: account_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_accounts')
-          field: account_id
-  - name: client_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_clients')
-          field: client_id
-  - name: advisor_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_advisors')
-          field: advisor_id
-  - name: benchmark_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_benchmarks')
-          field: benchmark_id
-- name: fct_benchmark_daily
-  description: One row per benchmark and trading date.
-  columns:
-  - name: benchmark_daily_id
-    data_tests:
-    - not_null
-    - unique
-  - name: benchmark_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_benchmarks')
-          field: benchmark_id
-- name: fct_security_prices
-  description: One row per security and trading date.
-  columns:
-  - name: security_prices_id
-    data_tests:
-    - not_null
-    - unique
-  - name: security_id
-    data_tests:
-    - not_null
-    - relationships:
-        arguments:
-          to: ref('dim_securities')
-          field: security_id
+  - name: fct_trades
+    description: 'Trades fact with conformed portfolio ownership keys; grain: trade_id. Trades business activity at its native fact grain.'
+    columns:
+      - name: trade_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: trades_row
+      - name: portfolio_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_portfolios')
+                field: portfolio_id
+        entity:
+          type: foreign
+          name: portfolio
+      - name: account_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_accounts')
+                field: account_id
+        entity:
+          type: foreign
+          name: account
+      - name: client_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_clients')
+                field: client_id
+        entity:
+          type: foreign
+          name: client
+      - name: advisor_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_advisors')
+                field: advisor_id
+        entity:
+          type: foreign
+          name: advisor
+      - name: benchmark_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_benchmarks')
+                field: benchmark_id
+        entity:
+          type: foreign
+          name: benchmark
+      - name: security_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_securities')
+                field: security_id
+        entity:
+          type: foreign
+          name: security
+      - name: trade_date
+        dimension:
+          type: time
+        granularity: day
+      - name: trade_type
+        dimension:
+          type: categorical
+    semantic_model:
+      enabled: true
+      name: fct_trades
+    agg_time_dimension: trade_date
+    metrics:
+      - name: total_trades
+        label: Total Trades
+        description: Number of executed trades.
+        type: simple
+        agg: count
+        expr: trade_id
+      - name: total_trade_volume
+        label: Total Trade Volume
+        description: Gross USD traded, buys plus sells.
+        type: simple
+        agg: sum
+        expr: trade_amount
+      - name: buy_volume
+        label: Buy Volume
+        description: Gross USD purchases.
+        type: simple
+        agg: sum
+        expr: buy_amount
+      - name: sell_volume
+        label: Sell Volume
+        description: Gross USD sales.
+        type: simple
+        agg: sum
+        expr: sell_amount
+      - name: total_commissions
+        label: Total Commissions
+        description: USD transaction commissions charged to portfolios.
+        type: simple
+        agg: sum
+        expr: commission_amount
+      - name: average_trade_size
+        label: Average Trade Size
+        description: Gross USD volume divided by executed trade count.
+        type: ratio
+        numerator: total_trade_volume
+        denominator: total_trades
+  - name: fct_positions
+    description: 'Positions fact with conformed portfolio ownership keys; grain: positions_id. Positions business activity at its native fact grain.'
+    columns:
+      - name: positions_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: positions_row
+      - name: portfolio_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_portfolios')
+                field: portfolio_id
+        entity:
+          type: foreign
+          name: portfolio
+      - name: account_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_accounts')
+                field: account_id
+        entity:
+          type: foreign
+          name: account
+      - name: client_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_clients')
+                field: client_id
+        entity:
+          type: foreign
+          name: client
+      - name: advisor_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_advisors')
+                field: advisor_id
+        entity:
+          type: foreign
+          name: advisor
+      - name: benchmark_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_benchmarks')
+                field: benchmark_id
+        entity:
+          type: foreign
+          name: benchmark
+      - name: security_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_securities')
+                field: security_id
+        entity:
+          type: foreign
+          name: security
+      - name: valuation_date
+        dimension:
+          type: time
+        granularity: day
+    semantic_model:
+      enabled: true
+      name: fct_positions
+    agg_time_dimension: valuation_date
+    metrics:
+      - name: holdings_market_value
+        label: Holdings Market Value
+        description: USD securities value at latest available monthly holdings snapshot.
+        type: simple
+        agg: sum
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: market_value
+      - name: holdings_cost_basis
+        label: Holdings Cost Basis
+        description: Remaining acquisition cost including buy commissions at month-end.
+        type: simple
+        agg: sum
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: cost_basis
+      - name: unrealized_gain
+        label: Unrealized Gain
+        description: Market value less remaining cost basis at month-end.
+        type: simple
+        agg: sum
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: unrealized_gain
+      - name: securities_held
+        label: Securities Held
+        description: Distinct securities held at latest monthly snapshot.
+        type: simple
+        agg: count_distinct
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: security_id
+      - name: unrealized_return
+        label: Unrealized Return
+        description: Unrealized gain divided by remaining cost basis; decimal fraction, not time-weighted return.
+        type: ratio
+        numerator: unrealized_gain
+        denominator: holdings_cost_basis
+  - name: fct_portfolio_daily
+    description: 'Portfolio daily fact with conformed portfolio ownership keys; grain: portfolio_daily_id. Portfolio daily business activity at its native fact grain.'
+    columns:
+      - name: portfolio_daily_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: portfolio_daily_row
+      - name: portfolio_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_portfolios')
+                field: portfolio_id
+        entity:
+          type: foreign
+          name: portfolio
+      - name: account_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_accounts')
+                field: account_id
+        entity:
+          type: foreign
+          name: account
+      - name: client_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_clients')
+                field: client_id
+        entity:
+          type: foreign
+          name: client
+      - name: advisor_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_advisors')
+                field: advisor_id
+        entity:
+          type: foreign
+          name: advisor
+      - name: benchmark_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_benchmarks')
+                field: benchmark_id
+        entity:
+          type: foreign
+          name: benchmark
+      - name: valuation_date
+        dimension:
+          type: time
+        granularity: day
+    semantic_model:
+      enabled: true
+      name: fct_portfolio_daily
+    agg_time_dimension: valuation_date
+    metrics:
+      - name: total_aum
+        label: Total Aum
+        description: USD cash plus securities at the last observed trading date in each requested period.
+        type: simple
+        agg: sum
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: total_market_value
+      - name: cash_balance
+        label: Cash Balance
+        description: USD cash at period end.
+        type: simple
+        agg: sum
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: cash_balance
+      - name: securities_market_value
+        label: Securities Market Value
+        description: USD securities value at period end, excluding cash.
+        type: simple
+        agg: sum
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: securities_market_value
+      - name: active_clients
+        label: Active Clients
+        description: Distinct funded clients at period end; all synthetic clients are active.
+        type: simple
+        agg: count_distinct
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: client_id
+      - name: active_accounts
+        label: Active Accounts
+        description: Distinct funded accounts at period end.
+        type: simple
+        agg: count_distinct
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: account_id
+      - name: active_portfolios
+        label: Active Portfolios
+        description: Distinct funded portfolios at period end.
+        type: simple
+        agg: count_distinct
+        non_additive_dimension:
+          name: valuation_date
+          window_agg: max
+        expr: portfolio_id
+      - name: net_investment_gain
+        label: Net Investment Gain
+        description: USD change in portfolio value excluding external flows, net of fees and commissions.
+        type: simple
+        agg: sum
+        expr: net_investment_gain
+      - name: average_aum_per_client
+        label: Average Aum Per Client
+        description: Period-end AUM divided by distinct funded clients.
+        type: ratio
+        numerator: total_aum
+        denominator: active_clients
+  - name: fct_cash_flows
+    description: 'Cash flows fact with conformed portfolio ownership keys; grain: cash_flow_id. Cash flows business activity at its native fact grain.'
+    columns:
+      - name: cash_flow_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: cash_flows_row
+      - name: portfolio_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_portfolios')
+                field: portfolio_id
+        entity:
+          type: foreign
+          name: portfolio
+      - name: account_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_accounts')
+                field: account_id
+        entity:
+          type: foreign
+          name: account
+      - name: client_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_clients')
+                field: client_id
+        entity:
+          type: foreign
+          name: client
+      - name: advisor_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_advisors')
+                field: advisor_id
+        entity:
+          type: foreign
+          name: advisor
+      - name: benchmark_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_benchmarks')
+                field: benchmark_id
+        entity:
+          type: foreign
+          name: benchmark
+      - name: flow_date
+        dimension:
+          type: time
+        granularity: day
+      - name: flow_type
+        dimension:
+          type: categorical
+    semantic_model:
+      enabled: true
+      name: fct_cash_flows
+    agg_time_dimension: flow_date
+    metrics:
+      - name: total_deposits
+        label: Total Deposits
+        description: External cash deposited in USD, including initial funding.
+        type: simple
+        agg: sum
+        expr: deposit_amount
+      - name: total_withdrawals
+        label: Total Withdrawals
+        description: External cash withdrawn in USD, expressed positively.
+        type: simple
+        agg: sum
+        expr: withdrawal_amount
+      - name: net_cash_flow
+        label: Net Cash Flow
+        description: Deposits less withdrawals in USD.
+        type: simple
+        agg: sum
+        expr: net_flow_amount
+      - name: net_cash_flow_measure_fill_nulls_with_0_join_to_timespine
+        agg: sum
+        expr: net_flow_amount
+        description: Deposits less withdrawals in USD.
+        type: simple
+        hidden: true
+        fill_nulls_with: 0
+        join_to_timespine: true
+      - name: rolling_30_day_net_cash_flow
+        label: Rolling 30 Day Net Cash Flow
+        description: Signed external cash flows accumulated over rolling 30 day.
+        type: cumulative
+        window: 30 days
+        input_metric:
+          name: net_cash_flow_measure_fill_nulls_with_0_join_to_timespine
+      - name: year_to_date_net_cash_flow
+        label: Year To Date Net Cash Flow
+        description: Signed external cash flows accumulated over year to date.
+        type: cumulative
+        grain_to_date: year
+        input_metric:
+          name: net_cash_flow_measure_fill_nulls_with_0_join_to_timespine
+      - name: cumulative_net_cash_flow
+        label: Cumulative Net Cash Flow
+        description: Signed external cash flows accumulated over cumulative.
+        type: cumulative
+        input_metric:
+          name: net_cash_flow_measure_fill_nulls_with_0_join_to_timespine
+
+  - name: fct_management_fees
+    description: 'Management fees fact with conformed portfolio ownership keys; grain: fee_id. Management fees business activity at its native fact grain.'
+    columns:
+      - name: fee_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: management_fees_row
+      - name: portfolio_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_portfolios')
+                field: portfolio_id
+        entity:
+          type: foreign
+          name: portfolio
+      - name: account_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_accounts')
+                field: account_id
+        entity:
+          type: foreign
+          name: account
+      - name: client_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_clients')
+                field: client_id
+        entity:
+          type: foreign
+          name: client
+      - name: advisor_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_advisors')
+                field: advisor_id
+        entity:
+          type: foreign
+          name: advisor
+      - name: benchmark_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_benchmarks')
+                field: benchmark_id
+        entity:
+          type: foreign
+          name: benchmark
+      - name: fee_date
+        dimension:
+          type: time
+        granularity: day
+    semantic_model:
+      enabled: true
+      name: fct_management_fees
+    agg_time_dimension: fee_date
+    metrics:
+      - name: management_fee_revenue
+        label: Management Fee Revenue
+        description: USD management fees charged during the period.
+        type: simple
+        agg: sum
+        expr: fee_amount
+      - name: management_fee_revenue_measure
+        agg: sum
+        expr: fee_amount
+        description: USD management fees charged during the period.
+        type: simple
+        hidden: true
+      - name: year_to_date_management_fees
+        label: Year To Date Management Fees
+        description: Management fees accumulated since January 1.
+        type: cumulative
+        grain_to_date: year
+
+        input_metric: management_fee_revenue_measure
+  - name: fct_benchmark_daily
+    description: One row per benchmark and trading date. Benchmark daily business activity at its native fact grain.
+    columns:
+      - name: benchmark_daily_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: benchmark_daily_row
+      - name: benchmark_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_benchmarks')
+                field: benchmark_id
+        entity:
+          type: foreign
+          name: benchmark
+      - name: return_date
+        dimension:
+          type: time
+        granularity: day
+    semantic_model:
+      enabled: true
+      name: fct_benchmark_daily
+    agg_time_dimension: return_date
+    metrics:
+      - name: benchmark_observations
+        label: Benchmark Observations
+        description: Number of benchmark daily observations.
+        type: simple
+        agg: count
+        expr: benchmark_daily_id
+  - name: fct_security_prices
+    description: One row per security and trading date. Security prices business activity at its native fact grain.
+    columns:
+      - name: security_prices_id
+        data_tests:
+          - not_null
+          - unique
+        entity:
+          type: primary
+          name: security_prices_row
+      - name: security_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_securities')
+                field: security_id
+        entity:
+          type: foreign
+          name: security
+      - name: price_date
+        dimension:
+          type: time
+        granularity: day
+    semantic_model:
+      enabled: true
+      name: fct_security_prices
+    agg_time_dimension: price_date
+    metrics:
+      - name: average_security_close
+        label: Average Security Close
+        description: Arithmetic mean of observed closing prices in USD; not a portfolio valuation.
+        type: simple
+        agg: average
+        expr: close_price

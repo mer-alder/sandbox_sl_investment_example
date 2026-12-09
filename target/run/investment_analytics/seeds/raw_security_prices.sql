@@ -1,8 +1,6 @@
  -- noqa: Should accept a string instead of a integer
     
     
-    
-        create transient table analytics.dbt_malder.raw_security_prices (SECURITY_ID number(38,0),PRICE_DATE date,CLOSE_PRICE number(24,2),CURRENCY varchar(100))
     ;
     -- dbt seed --
     

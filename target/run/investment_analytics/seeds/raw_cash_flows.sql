@@ -1,8 +1,6 @@
  -- noqa: Should accept a string instead of a integer
     
     
-    
-        create transient table analytics.dbt_malder.raw_cash_flows (CASH_FLOW_ID number(38,0),PORTFOLIO_ID number(38,0),FLOW_DATE date,FLOW_TYPE varchar(100),AMOUNT number(24,2))
     ;
     -- dbt seed --
     

@@ -1,8 +1,6 @@
  -- noqa: Should accept a string instead of a integer
     
     
-    
-        create transient table analytics.dbt_malder.raw_management_fees (FEE_ID number(38,0),PORTFOLIO_ID number(38,0),FEE_DATE date,FEE_AMOUNT number(24,2))
     ;
     -- dbt seed --
     
