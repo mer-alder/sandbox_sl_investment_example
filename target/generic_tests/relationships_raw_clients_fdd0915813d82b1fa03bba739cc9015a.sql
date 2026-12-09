@@ -1,0 +1,1 @@
+{{ test_relationships(column_name="advisor_id", field="advisor_id", model=get_where_subquery(ref('raw_clients')), to=ref('raw_advisors')) }}

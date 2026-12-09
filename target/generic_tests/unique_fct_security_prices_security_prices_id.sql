@@ -1,0 +1,1 @@
+{{ test_unique(column_name="security_prices_id", model=get_where_subquery(ref('fct_security_prices'))) }}

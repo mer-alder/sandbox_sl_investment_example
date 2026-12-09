@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="investment_strategy", model=get_where_subquery(ref('raw_portfolios'))) }}

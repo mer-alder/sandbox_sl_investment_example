@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="trade_amount", model=get_where_subquery(ref('raw_trades'))) }}

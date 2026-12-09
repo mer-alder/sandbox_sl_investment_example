@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="annual_fee_rate", model=get_where_subquery(ref('raw_portfolios'))) }}

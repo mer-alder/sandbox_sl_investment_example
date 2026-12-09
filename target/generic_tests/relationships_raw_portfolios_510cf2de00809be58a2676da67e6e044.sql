@@ -1,0 +1,1 @@
+{{ test_relationships(column_name="benchmark_id", field="benchmark_id", model=get_where_subquery(ref('raw_portfolios')), to=ref('raw_benchmarks')) }}

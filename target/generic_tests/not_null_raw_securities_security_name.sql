@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="security_name", model=get_where_subquery(ref('raw_securities'))) }}

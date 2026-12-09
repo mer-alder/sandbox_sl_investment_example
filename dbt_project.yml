@@ -39,3 +39,5 @@ seeds:
   investment_analytics:
     +quote_columns: false
     +tags: ["seed"]
+flags:
+  require_generic_test_arguments_property: true

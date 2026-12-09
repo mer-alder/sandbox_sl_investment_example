@@ -1,0 +1,7 @@
+
+
+select
+    benchmark_id,
+    benchmark_name,
+    benchmark_category
+from analytics.dbt_malder.raw_benchmarks
