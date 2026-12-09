@@ -1,0 +1,6 @@
+{{ config(materialized='table') }}
+
+select p.*, s.close_price, round(p.quantity*s.close_price,2) as market_value,
+ round(p.quantity*s.close_price-p.cost_basis,2) as unrealized_gain
+from {{ ref('stg_portfolio_positions') }} p
+join {{ ref('stg_security_prices') }} s on p.security_id=s.security_id and p.valuation_date=s.price_date

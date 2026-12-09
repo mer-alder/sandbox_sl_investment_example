@@ -1,0 +1,30 @@
+version: 2
+models:
+- name: int_portfolio_context
+  description: Conformed ownership keys for every portfolio.
+  columns:
+  - name: portfolio_id
+    data_tests:
+    - not_null
+    - unique
+- name: int_positions_valued
+  description: Month-end holdings marked to closing price; cost basis includes acquisition commissions.
+  columns: []
+- name: int_cash_flows_classified
+  description: Positive deposits and withdrawals; signed net external flows.
+  columns:
+  - name: cash_flow_id
+    data_tests:
+    - not_null
+    - unique
+- name: int_portfolio_daily_returns
+  description: Daily net investment gain and approximate beginning-of-day-flow return; not a certified performance
+    calculation.
+  columns: []
+- name: int_trades_enriched
+  description: Gross trade amounts separated by direction.
+  columns:
+  - name: trade_id
+    data_tests:
+    - not_null
+    - unique

@@ -1,0 +1,254 @@
+version: 2
+models:
+- name: fct_trades
+  description: 'Trades fact with conformed portfolio ownership keys; grain: trade_id.'
+  columns:
+  - name: trade_id
+    data_tests:
+    - not_null
+    - unique
+  - name: portfolio_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_portfolios')
+          field: portfolio_id
+  - name: account_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_accounts')
+          field: account_id
+  - name: client_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_clients')
+          field: client_id
+  - name: advisor_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_advisors')
+          field: advisor_id
+  - name: benchmark_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_benchmarks')
+          field: benchmark_id
+  - name: security_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_securities')
+          field: security_id
+- name: fct_positions
+  description: 'Positions fact with conformed portfolio ownership keys; grain: positions_id.'
+  columns:
+  - name: positions_id
+    data_tests:
+    - not_null
+    - unique
+  - name: portfolio_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_portfolios')
+          field: portfolio_id
+  - name: account_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_accounts')
+          field: account_id
+  - name: client_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_clients')
+          field: client_id
+  - name: advisor_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_advisors')
+          field: advisor_id
+  - name: benchmark_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_benchmarks')
+          field: benchmark_id
+  - name: security_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_securities')
+          field: security_id
+- name: fct_portfolio_daily
+  description: 'Portfolio daily fact with conformed portfolio ownership keys; grain: portfolio_daily_id.'
+  columns:
+  - name: portfolio_daily_id
+    data_tests:
+    - not_null
+    - unique
+  - name: portfolio_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_portfolios')
+          field: portfolio_id
+  - name: account_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_accounts')
+          field: account_id
+  - name: client_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_clients')
+          field: client_id
+  - name: advisor_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_advisors')
+          field: advisor_id
+  - name: benchmark_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_benchmarks')
+          field: benchmark_id
+- name: fct_cash_flows
+  description: 'Cash flows fact with conformed portfolio ownership keys; grain: cash_flow_id.'
+  columns:
+  - name: cash_flow_id
+    data_tests:
+    - not_null
+    - unique
+  - name: portfolio_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_portfolios')
+          field: portfolio_id
+  - name: account_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_accounts')
+          field: account_id
+  - name: client_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_clients')
+          field: client_id
+  - name: advisor_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_advisors')
+          field: advisor_id
+  - name: benchmark_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_benchmarks')
+          field: benchmark_id
+- name: fct_management_fees
+  description: 'Management fees fact with conformed portfolio ownership keys; grain: fee_id.'
+  columns:
+  - name: fee_id
+    data_tests:
+    - not_null
+    - unique
+  - name: portfolio_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_portfolios')
+          field: portfolio_id
+  - name: account_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_accounts')
+          field: account_id
+  - name: client_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_clients')
+          field: client_id
+  - name: advisor_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_advisors')
+          field: advisor_id
+  - name: benchmark_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_benchmarks')
+          field: benchmark_id
+- name: fct_benchmark_daily
+  description: One row per benchmark and trading date.
+  columns:
+  - name: benchmark_daily_id
+    data_tests:
+    - not_null
+    - unique
+  - name: benchmark_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_benchmarks')
+          field: benchmark_id
+- name: fct_security_prices
+  description: One row per security and trading date.
+  columns:
+  - name: security_prices_id
+    data_tests:
+    - not_null
+    - unique
+  - name: security_id
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('dim_securities')
+          field: security_id

@@ -1,0 +1,41 @@
+version: 2
+models:
+- name: stg_accounts
+  description: Typed source records for accounts; types are configured in seed YAML.
+  columns: []
+- name: stg_advisors
+  description: Typed source records for advisors; types are configured in seed YAML.
+  columns: []
+- name: stg_benchmark_returns
+  description: Typed source records for benchmark returns; types are configured in seed YAML.
+  columns: []
+- name: stg_benchmarks
+  description: Typed source records for benchmarks; types are configured in seed YAML.
+  columns: []
+- name: stg_cash_flows
+  description: Typed source records for cash flows; types are configured in seed YAML.
+  columns: []
+- name: stg_clients
+  description: Typed source records for clients; types are configured in seed YAML.
+  columns: []
+- name: stg_management_fees
+  description: Typed source records for management fees; types are configured in seed YAML.
+  columns: []
+- name: stg_portfolio_positions
+  description: Typed source records for portfolio positions; types are configured in seed YAML.
+  columns: []
+- name: stg_portfolio_valuations
+  description: Typed source records for portfolio valuations; types are configured in seed YAML.
+  columns: []
+- name: stg_portfolios
+  description: Typed source records for portfolios; types are configured in seed YAML.
+  columns: []
+- name: stg_securities
+  description: Typed source records for securities; types are configured in seed YAML.
+  columns: []
+- name: stg_security_prices
+  description: Typed source records for security prices; types are configured in seed YAML.
+  columns: []
+- name: stg_trades
+  description: Typed source records for trades; types are configured in seed YAML.
+  columns: []

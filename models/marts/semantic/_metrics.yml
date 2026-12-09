@@ -1,0 +1,208 @@
+metrics:
+- name: total_trades
+  label: Total Trades
+  description: Number of executed trades.
+  type: simple
+  type_params:
+    measure: total_trades_measure
+- name: total_trade_volume
+  label: Total Trade Volume
+  description: Gross USD traded, buys plus sells.
+  type: simple
+  type_params:
+    measure: total_trade_volume_measure
+- name: buy_volume
+  label: Buy Volume
+  description: Gross USD purchases.
+  type: simple
+  type_params:
+    measure: buy_volume_measure
+- name: sell_volume
+  label: Sell Volume
+  description: Gross USD sales.
+  type: simple
+  type_params:
+    measure: sell_volume_measure
+- name: total_commissions
+  label: Total Commissions
+  description: USD transaction commissions charged to portfolios.
+  type: simple
+  type_params:
+    measure: total_commissions_measure
+- name: average_trade_size
+  label: Average Trade Size
+  description: Gross USD volume divided by executed trade count.
+  type: ratio
+  type_params:
+    numerator: total_trade_volume
+    denominator: total_trades
+- name: total_deposits
+  label: Total Deposits
+  description: External cash deposited in USD, including initial funding.
+  type: simple
+  type_params:
+    measure: total_deposits_measure
+- name: total_withdrawals
+  label: Total Withdrawals
+  description: External cash withdrawn in USD, expressed positively.
+  type: simple
+  type_params:
+    measure: total_withdrawals_measure
+- name: net_cash_flow
+  label: Net Cash Flow
+  description: Deposits less withdrawals in USD.
+  type: simple
+  type_params:
+    measure: net_cash_flow_measure
+- name: rolling_30_day_net_cash_flow
+  label: Rolling 30 Day Net Cash Flow
+  description: Signed external cash flows accumulated over rolling 30 day.
+  type: cumulative
+  type_params:
+    measure:
+      name: net_cash_flow_measure
+      fill_nulls_with: 0
+      join_to_timespine: true
+    window: 30 days
+- name: year_to_date_net_cash_flow
+  label: Year To Date Net Cash Flow
+  description: Signed external cash flows accumulated over year to date.
+  type: cumulative
+  type_params:
+    measure:
+      name: net_cash_flow_measure
+      fill_nulls_with: 0
+      join_to_timespine: true
+    grain_to_date: year
+- name: cumulative_net_cash_flow
+  label: Cumulative Net Cash Flow
+  description: Signed external cash flows accumulated over cumulative.
+  type: cumulative
+  type_params:
+    measure:
+      name: net_cash_flow_measure
+      fill_nulls_with: 0
+      join_to_timespine: true
+- name: total_aum
+  label: Total Aum
+  description: USD cash plus securities at the last observed trading date in each requested period.
+  type: simple
+  type_params:
+    measure: total_aum_measure
+- name: cash_balance
+  label: Cash Balance
+  description: USD cash at period end.
+  type: simple
+  type_params:
+    measure: cash_balance_measure
+- name: securities_market_value
+  label: Securities Market Value
+  description: USD securities value at period end, excluding cash.
+  type: simple
+  type_params:
+    measure: securities_market_value_measure
+- name: active_clients
+  label: Active Clients
+  description: Distinct funded clients at period end; all synthetic clients are active.
+  type: simple
+  type_params:
+    measure: active_clients_measure
+- name: active_accounts
+  label: Active Accounts
+  description: Distinct funded accounts at period end.
+  type: simple
+  type_params:
+    measure: active_accounts_measure
+- name: active_portfolios
+  label: Active Portfolios
+  description: Distinct funded portfolios at period end.
+  type: simple
+  type_params:
+    measure: active_portfolios_measure
+- name: net_investment_gain
+  label: Net Investment Gain
+  description: USD change in portfolio value excluding external flows, net of fees and commissions.
+  type: simple
+  type_params:
+    measure: net_investment_gain_measure
+- name: average_aum_per_client
+  label: Average Aum Per Client
+  description: Period-end AUM divided by distinct funded clients.
+  type: ratio
+  type_params:
+    numerator: total_aum
+    denominator: active_clients
+- name: holdings_market_value
+  label: Holdings Market Value
+  description: USD securities value at latest available monthly holdings snapshot.
+  type: simple
+  type_params:
+    measure: holdings_market_value_measure
+- name: holdings_cost_basis
+  label: Holdings Cost Basis
+  description: Remaining acquisition cost including buy commissions at month-end.
+  type: simple
+  type_params:
+    measure: holdings_cost_basis_measure
+- name: unrealized_gain
+  label: Unrealized Gain
+  description: Market value less remaining cost basis at month-end.
+  type: simple
+  type_params:
+    measure: unrealized_gain_measure
+- name: securities_held
+  label: Securities Held
+  description: Distinct securities held at latest monthly snapshot.
+  type: simple
+  type_params:
+    measure: securities_held_measure
+- name: unrealized_return
+  label: Unrealized Return
+  description: Unrealized gain divided by remaining cost basis; decimal fraction, not time-weighted return.
+  type: ratio
+  type_params:
+    numerator: unrealized_gain
+    denominator: holdings_cost_basis
+- name: management_fee_revenue
+  label: Management Fee Revenue
+  description: USD management fees charged during the period.
+  type: simple
+  type_params:
+    measure: management_fee_revenue_measure
+- name: total_fee_and_commission_revenue
+  label: Total Fee And Commission Revenue
+  description: Management fees plus trading commissions; assumes commissions are retained by the firm.
+  type: derived
+  type_params:
+    expr: fees + commissions
+    metrics:
+    - name: management_fee_revenue
+      alias: fees
+    - name: total_commissions
+      alias: commissions
+- name: year_to_date_management_fees
+  label: Year To Date Management Fees
+  description: Management fees accumulated since January 1.
+  type: cumulative
+  type_params:
+    measure: management_fee_revenue_measure
+    grain_to_date: year
+- name: period_fee_to_ending_aum
+  label: Period Fee To Ending Aum
+  description: Period management fees divided by ending AUM; not annualized or an effective contractual fee rate.
+  type: ratio
+  type_params:
+    numerator: management_fee_revenue
+    denominator: total_aum
+- name: benchmark_observations
+  label: Benchmark Observations
+  description: Number of benchmark daily observations.
+  type: simple
+  type_params:
+    measure: benchmark_observations_measure
+- name: average_security_close
+  label: Average Security Close
+  description: Arithmetic mean of observed closing prices in USD; not a portfolio valuation.
+  type: simple
+  type_params:
+    measure: average_security_close_measure

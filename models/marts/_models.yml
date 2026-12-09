@@ -1,0 +1,12 @@
+version: 2
+models:
+- name: metricflow_time_spine
+  description: "Continuous daily calendar including weekends, 2024\u20132026."
+  columns:
+  - name: date_day
+    data_tests:
+    - not_null
+    - unique
+    granularity: day
+  time_spine:
+    standard_granularity_column: date_day

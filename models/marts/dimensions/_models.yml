@@ -1,0 +1,44 @@
+version: 2
+models:
+- name: dim_advisors
+  description: One row per advisors; current synthetic reference attributes.
+  columns:
+  - name: advisor_id
+    data_tests:
+    - not_null
+    - unique
+- name: dim_clients
+  description: One row per clients; current synthetic reference attributes.
+  columns:
+  - name: client_id
+    data_tests:
+    - not_null
+    - unique
+- name: dim_accounts
+  description: One row per accounts; current synthetic reference attributes.
+  columns:
+  - name: account_id
+    data_tests:
+    - not_null
+    - unique
+- name: dim_portfolios
+  description: One row per portfolios; current synthetic reference attributes.
+  columns:
+  - name: portfolio_id
+    data_tests:
+    - not_null
+    - unique
+- name: dim_securities
+  description: One row per securities; current synthetic reference attributes.
+  columns:
+  - name: security_id
+    data_tests:
+    - not_null
+    - unique
+- name: dim_benchmarks
+  description: One row per benchmarks; current synthetic reference attributes.
+  columns:
+  - name: benchmark_id
+    data_tests:
+    - not_null
+    - unique
