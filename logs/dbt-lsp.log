@@ -1,0 +1,865 @@
+==================== 2026-12-09T14:50:04.425684Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-12-09T14:50:04.425879Z | 86fc2020-6cbc-441c-a5f2-d11814c5a95e ====================
+14:50:04.425910 [info ]: Starting dbt LSP server
+14:50:04.425937 [info ]: Connecting to LSP client on port 44393
+14:50:04.426323 [info ]: Successfully connected to LSP client
+14:50:04.426359 [info ]: Creating LSP service...
+14:50:04.427443 [info ]: Creating LSP server...
+14:50:04.427457 [info ]: Starting LSP server...
+==================== 2026-12-09T14:50:04.687660Z | b09519d6-be11-42d4-9fdd-f3353b4e6422 ====================
+14:50:04.687809 [info ]: Started loading project
+14:50:04.688719 [info ]: Loading ~/.dbt/profiles.yml
+14:50:04.699323 [debug]:    Started loading packages
+14:50:04.701218 [debug]:     Loaded [  0.00s] packages
+14:50:04.701865 [info ]: Finished loading project [  0.01s]
+14:50:04.702180 [info ]: Started parsing (40 nodes)
+14:50:04.742918 [debug]: Finished parsing models/intermediate/_models.yml [  0.00s]
+14:50:04.743037 [debug]: Finished parsing models/marts/_models.yml [  0.00s]
+14:50:04.743226 [debug]: Finished parsing models/marts/dimensions/_models.yml [  0.00s]
+14:50:04.743468 [debug]:    Started building model nodes
+14:50:04.743466 [debug]:    Started building model nodes
+14:50:04.743501 [debug]:   Finished [  0.00s] building model nodes
+14:50:04.743512 [debug]:   Finished [  0.00s] building model nodes
+14:50:04.743963 [debug]: Finished parsing models/marts/facts/_models.yml [  0.00s]
+14:50:04.744039 [debug]:    Started resolving data tests
+14:50:04.744082 [debug]:   Finished [  0.00s] resolving data tests
+14:50:04.744093 [debug]:    Started resolving data tests
+14:50:04.744120 [debug]:   Finished [  0.00s] resolving data tests
+14:50:04.744704 [debug]: Finished parsing models/marts/semantic/_metrics.yml [  0.00s]
+14:50:04.746033 [warn ]: [SemanticModelDeprecated (dbt1157)]: The package 'investment_analytics' defines semantic models and metrics using the legacy YAML. Please migrate to the new YAML to use the semantic layer with dbt.
+14:50:04.746117 [debug]: Finished parsing models/marts/semantic/_semantic_models.yml [  0.00s]
+14:50:04.746487 [debug]: Finished parsing models/staging/_models.yml [  0.00s]
+14:50:04.748422 [debug]: Finished parsing seeds/_seeds.yml [  0.00s]
+14:50:04.761603 [debug]: Finished parsing models/intermediate/int_cash_flows_classified.sql [  0.00s]
+14:50:04.761957 [debug]: Finished parsing models/intermediate/int_portfolio_context.sql [  0.00s]
+14:50:04.762320 [debug]: Finished parsing models/intermediate/int_portfolio_daily_returns.sql [  0.00s]
+14:50:04.762905 [debug]: Finished parsing models/intermediate/int_positions_valued.sql [  0.00s]
+14:50:04.763349 [debug]: Finished parsing models/intermediate/int_trades_enriched.sql [  0.00s]
+14:50:04.763759 [debug]: Finished parsing models/marts/dimensions/dim_accounts.sql [  0.00s]
+14:50:04.764142 [debug]: Finished parsing models/marts/dimensions/dim_advisors.sql [  0.00s]
+14:50:04.764528 [debug]: Finished parsing models/marts/dimensions/dim_benchmarks.sql [  0.00s]
+14:50:04.764897 [debug]: Finished parsing models/marts/dimensions/dim_clients.sql [  0.00s]
+14:50:04.765268 [debug]: Finished parsing models/marts/dimensions/dim_portfolios.sql [  0.00s]
+14:50:04.765689 [debug]: Finished parsing models/marts/dimensions/dim_securities.sql [  0.00s]
+14:50:04.766133 [debug]: Finished parsing models/marts/facts/fct_benchmark_daily.sql [  0.00s]
+14:50:04.766654 [debug]: Finished parsing models/marts/facts/fct_cash_flows.sql [  0.00s]
+14:50:04.767277 [debug]: Finished parsing models/marts/facts/fct_management_fees.sql [  0.00s]
+14:50:04.767887 [debug]: Finished parsing models/marts/facts/fct_portfolio_daily.sql [  0.00s]
+14:50:04.768354 [debug]: Finished parsing models/marts/facts/fct_positions.sql [  0.00s]
+14:50:04.768929 [debug]: Finished parsing models/marts/facts/fct_security_prices.sql [  0.00s]
+14:50:04.769426 [debug]: Finished parsing models/marts/facts/fct_trades.sql [  0.00s]
+14:50:04.770305 [debug]: Finished parsing models/marts/metricflow_time_spine.sql [  0.00s]
+14:50:04.770793 [debug]: Finished parsing models/staging/stg_accounts.sql [  0.00s]
+14:50:04.771377 [debug]: Finished parsing models/staging/stg_advisors.sql [  0.00s]
+14:50:04.771752 [debug]: Finished parsing models/staging/stg_benchmark_returns.sql [  0.00s]
+14:50:04.772316 [debug]: Finished parsing models/staging/stg_benchmarks.sql [  0.00s]
+14:50:04.772704 [debug]: Finished parsing models/staging/stg_cash_flows.sql [  0.00s]
+14:50:04.773247 [debug]: Finished parsing models/staging/stg_clients.sql [  0.00s]
+14:50:04.773703 [debug]: Finished parsing models/staging/stg_management_fees.sql [  0.00s]
+14:50:04.774160 [debug]: Finished parsing models/staging/stg_portfolio_positions.sql [  0.00s]
+14:50:04.774567 [debug]: Finished parsing models/staging/stg_portfolio_valuations.sql [  0.00s]
+14:50:04.775070 [debug]: Finished parsing models/staging/stg_portfolios.sql [  0.00s]
+14:50:04.775465 [debug]: Finished parsing models/staging/stg_securities.sql [  0.00s]
+14:50:04.775848 [debug]: Finished parsing models/staging/stg_security_prices.sql [  0.00s]
+14:50:04.776649 [debug]:    Started building model nodes
+14:50:04.787462 [debug]:   Finished [  0.01s] building model nodes
+14:50:04.787941 [debug]:    Started resolving data tests
+14:50:04.787971 [debug]:   Finished [  0.00s] resolving data tests
+14:50:04.788133 [debug]: Finished parsing models/staging/stg_trades.sql [  0.01s]
+14:50:04.789606 [debug]:    Started typechecking macros
+14:50:04.871533 [debug]:   Finished [  0.08s] typechecking macros
+14:50:04.873025 [info ]: Finished parsing [  0.17s] (40 nodes, 0 skipped, 0 errors)
+14:50:04.873193 [debug]: dbt State service disabled by configuration; executing normally
+14:50:04.873566 [info ]: Cached model count updated: 32 models (estimate)
+14:50:04.873580 [info ]: Cached model count updated: 32 models (accurate)
+14:50:04.873662 [info ]: Started scheduling
+14:50:04.873778 [info ]: Finished scheduling [  0.00s]
+14:50:04.873792 [debug]: Compilation - 0 nodes selected: {}
+14:50:04.873822 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:50:04.873839 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:50:04.873852 [info ]: Started scheduling
+14:50:04.874128 [info ]: Finished scheduling [  0.00s]
+14:50:04.877198 [info ]: Started building task graph
+14:50:04.877241 [info ]: Finished building task graph [  0.00s]
+14:50:04.883166 [info ]: Started scheduling
+14:50:04.883229 [info ]: Finished scheduling [  0.00s]
+14:50:04.883336 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'default' [195ms]
+14:50:04.883406 [info ]: Cached model count updated: 32 models (accurate)
+==================== 2026-12-09T14:50:07.147821Z | 09725aa6-b044-43b2-b2ac-a0db1f2cff69 ====================
+14:50:07.147891 [info ]: Started loading project
+14:50:07.148232 [info ]: Loading ~/.dbt/profiles.yml
+14:50:07.152204 [info ]: Finished loading project [  0.00s]
+14:50:07.179152 [info ]: Cached model count updated: 32 models (estimate)
+14:50:07.179184 [info ]: Cached model count updated: 32 models (accurate)
+14:50:07.179250 [info ]: Started scheduling
+14:50:07.179543 [info ]: Finished scheduling [  0.00s]
+14:50:07.179590 [debug]: Compilation - 45 nodes selected: {"model.investment_analytics.dim_accounts", "model.investment_analytics.dim_advisors", "model.investment_analytics.dim_benchmarks", "model.investment_analytics.dim_clients", "model.investment_analytics.dim_portfolios", "model.investment_analytics.dim_securities", "model.investment_analytics.fct_benchmark_daily", "model.investment_analytics.fct_cash_flows", "model.investment_analytics.fct_management_fees", "model.investment_analytics.fct_portfolio_daily", "model.investment_analytics.fct_positions", "model.investment_analytics.fct_security_prices", "model.investment_analytics.fct_trades", "model.investment_analytics.int_cash_flows_classified", "model.investment_analytics.int_portfolio_context", "model.investment_analytics.int_portfolio_daily_returns", "model.investment_analytics.int_positions_valued", "model.investment_analytics.int_trades_enriched", "model.investment_analytics.metricflow_time_spine", "model.investment_analytics.stg_accounts", "model.investment_analytics.stg_advisors", "model.investment_analytics.stg_benchmark_returns", "model.investment_analytics.stg_benchmarks", "model.investment_analytics.stg_cash_flows", "model.investment_analytics.stg_clients", "model.investment_analytics.stg_management_fees", "model.investment_analytics.stg_portfolio_positions", "model.investment_analytics.stg_portfolio_valuations", "model.investment_analytics.stg_portfolios", "model.investment_analytics.stg_securities", "model.investment_analytics.stg_security_prices", "model.investment_analytics.stg_trades", "seed.investment_analytics.raw_accounts", "seed.investment_analytics.raw_advisors", "seed.investment_analytics.raw_benchmark_returns", "seed.investment_analytics.raw_benchmarks", "seed.investment_analytics.raw_cash_flows", "seed.investment_analytics.raw_clients", "seed.investment_analytics.raw_management_fees", "seed.investment_analytics.raw_portfolio_positions", "seed.investment_analytics.raw_portfolio_valuations", "seed.investment_analytics.raw_portfolios", "seed.investment_analytics.raw_securities", "seed.investment_analytics.raw_security_prices", "seed.investment_analytics.raw_trades"}
+14:50:07.181810 [info ]: Started building task graph
+14:50:07.182064 [info ]: Finished building task graph [  0.00s]
+14:50:07.540669 [info ]: Started rendering (45 nodes)
+14:50:07.540707 [info ]: Started model dbt_malder.metricflow_time_spine
+14:50:07.540729 [debug]: Started rendering model dbt_malder.metricflow_time_spine
+14:50:07.540760 [info ]: Started model dbt_malder.fct_trades
+14:50:07.540768 [debug]: Started rendering model dbt_malder.fct_trades
+14:50:07.540782 [info ]: Started model dbt_malder.int_trades_enriched
+14:50:07.540792 [debug]: Started rendering model dbt_malder.int_trades_enriched
+14:50:07.540802 [info ]: Started model dbt_malder.stg_trades
+14:50:07.540812 [debug]: Started rendering model dbt_malder.stg_trades
+14:50:07.540825 [info ]: Started seed dbt_malder.raw_trades
+14:50:07.540833 [debug]: Started rendering seed dbt_malder.raw_trades
+14:50:07.540844 [info ]: Started model dbt_malder.fct_security_prices
+14:50:07.540853 [debug]: Started rendering model dbt_malder.fct_security_prices
+14:50:07.540862 [info ]: Started model dbt_malder.fct_positions
+14:50:07.540873 [debug]: Started rendering model dbt_malder.fct_positions
+14:50:07.540883 [info ]: Started model dbt_malder.int_positions_valued
+14:50:07.540940 [debug]: Started rendering model dbt_malder.int_positions_valued
+14:50:07.540963 [info ]: Started model dbt_malder.stg_security_prices
+14:50:07.540973 [debug]: Started rendering model dbt_malder.stg_security_prices
+14:50:07.540985 [info ]: Started seed dbt_malder.raw_security_prices
+14:50:07.540997 [debug]: Started rendering seed dbt_malder.raw_security_prices
+14:50:07.541011 [info ]: Started model dbt_malder.stg_portfolio_positions
+14:50:07.541023 [debug]: Started rendering model dbt_malder.stg_portfolio_positions
+14:50:07.541040 [info ]: Started seed dbt_malder.raw_portfolio_positions
+14:50:07.541050 [debug]: Started rendering seed dbt_malder.raw_portfolio_positions
+14:50:07.541063 [info ]: Started model dbt_malder.fct_portfolio_daily
+14:50:07.541071 [debug]: Started rendering model dbt_malder.fct_portfolio_daily
+14:50:07.541116 [info ]: Started model dbt_malder.int_portfolio_daily_returns
+14:50:07.541129 [debug]: Started rendering model dbt_malder.int_portfolio_daily_returns
+14:50:07.541146 [info ]: Started model dbt_malder.stg_portfolio_valuations
+14:50:07.541155 [debug]: Started rendering model dbt_malder.stg_portfolio_valuations
+14:50:07.541174 [info ]: Started seed dbt_malder.raw_portfolio_valuations
+14:50:07.541183 [debug]: Started rendering seed dbt_malder.raw_portfolio_valuations
+14:50:07.541192 [info ]: Started model dbt_malder.fct_management_fees
+14:50:07.541202 [debug]: Started rendering model dbt_malder.fct_management_fees
+14:50:07.541210 [info ]: Started model dbt_malder.stg_management_fees
+14:50:07.541235 [debug]: Started rendering model dbt_malder.stg_management_fees
+14:50:07.541253 [info ]: Started seed dbt_malder.raw_management_fees
+14:50:07.541262 [debug]: Started rendering seed dbt_malder.raw_management_fees
+14:50:07.541271 [info ]: Started model dbt_malder.fct_cash_flows
+14:50:07.541282 [debug]: Started rendering model dbt_malder.fct_cash_flows
+14:50:07.541296 [info ]: Started model dbt_malder.int_portfolio_context
+14:50:07.541327 [debug]: Started rendering model dbt_malder.int_portfolio_context
+14:50:07.541342 [info ]: Started model dbt_malder.int_cash_flows_classified
+14:50:07.541350 [debug]: Started rendering model dbt_malder.int_cash_flows_classified
+14:50:07.541361 [info ]: Started model dbt_malder.stg_cash_flows
+14:50:07.541370 [debug]: Started rendering model dbt_malder.stg_cash_flows
+14:50:07.541381 [info ]: Started seed dbt_malder.raw_cash_flows
+14:50:07.541390 [debug]: Started rendering seed dbt_malder.raw_cash_flows
+14:50:07.541400 [info ]: Started model dbt_malder.fct_benchmark_daily
+14:50:07.541408 [debug]: Started rendering model dbt_malder.fct_benchmark_daily
+14:50:07.541418 [info ]: Started model dbt_malder.stg_benchmark_returns
+14:50:07.541426 [debug]: Started rendering model dbt_malder.stg_benchmark_returns
+14:50:07.541439 [info ]: Started seed dbt_malder.raw_benchmark_returns
+14:50:07.541446 [debug]: Started rendering seed dbt_malder.raw_benchmark_returns
+14:50:07.541456 [info ]: Started model dbt_malder.dim_securities
+14:50:07.541465 [debug]: Started rendering model dbt_malder.dim_securities
+14:50:07.541474 [info ]: Started model dbt_malder.stg_securities
+14:50:07.541483 [debug]: Started rendering model dbt_malder.stg_securities
+14:50:07.541531 [info ]: Started seed dbt_malder.raw_securities
+14:50:07.541542 [debug]: Started rendering seed dbt_malder.raw_securities
+14:50:07.541557 [info ]: Started model dbt_malder.dim_portfolios
+14:50:07.541565 [debug]: Started rendering model dbt_malder.dim_portfolios
+14:50:07.541572 [info ]: Started model dbt_malder.stg_portfolios
+14:50:07.541582 [debug]: Started rendering model dbt_malder.stg_portfolios
+14:50:07.541602 [info ]: Started seed dbt_malder.raw_portfolios
+14:50:07.541610 [debug]: Started rendering seed dbt_malder.raw_portfolios
+14:50:07.541622 [info ]: Started model dbt_malder.dim_clients
+14:50:07.541630 [debug]: Started rendering model dbt_malder.dim_clients
+14:50:07.541638 [info ]: Started model dbt_malder.stg_clients
+14:50:07.541648 [debug]: Started rendering model dbt_malder.stg_clients
+14:50:07.541661 [info ]: Started seed dbt_malder.raw_clients
+14:50:07.541670 [debug]: Started rendering seed dbt_malder.raw_clients
+14:50:07.541684 [info ]: Started model dbt_malder.dim_benchmarks
+14:50:07.541693 [debug]: Started rendering model dbt_malder.dim_benchmarks
+14:50:07.541701 [info ]: Started model dbt_malder.stg_benchmarks
+14:50:07.541711 [debug]: Started rendering model dbt_malder.stg_benchmarks
+14:50:07.541721 [info ]: Started seed dbt_malder.raw_benchmarks
+14:50:07.541728 [debug]: Started rendering seed dbt_malder.raw_benchmarks
+14:50:07.541750 [debug]: Compiled SQL for node model.investment_analytics.int_trades_enriched at target/.lsp/compiled/investment_analytics/models/intermediate/int_trades_enriched.sql
+14:50:07.541750 [debug]: Compiled SQL for node model.investment_analytics.fct_security_prices at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_security_prices.sql
+14:50:07.541766 [info ]: Started model dbt_malder.dim_advisors
+14:50:07.541773 [debug]: Started rendering model dbt_malder.dim_advisors
+14:50:07.541780 [debug]: Compiled SQL for node model.investment_analytics.stg_trades at target/.lsp/compiled/investment_analytics/models/staging/stg_trades.sql
+14:50:07.541794 [info ]: Started model dbt_malder.stg_advisors
+14:50:07.541795 [debug]: Compiled SQL for node model.investment_analytics.metricflow_time_spine at target/.lsp/compiled/investment_analytics/models/marts/metricflow_time_spine.sql
+14:50:07.541808 [debug]: Started rendering model dbt_malder.stg_advisors
+14:50:07.541817 [debug]: Compiled SQL for node model.investment_analytics.fct_trades at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_trades.sql
+14:50:07.541827 [info ]: Started seed dbt_malder.raw_advisors
+14:50:07.541846 [debug]: Started rendering seed dbt_malder.raw_advisors
+14:50:07.541845 [debug]: Compiled SQL for node model.investment_analytics.fct_positions at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_positions.sql
+14:50:07.541880 [info ]: Started model dbt_malder.dim_accounts
+14:50:07.541896 [debug]: Started rendering model dbt_malder.dim_accounts
+14:50:07.541918 [info ]: Started model dbt_malder.stg_accounts
+14:50:07.541931 [debug]: Started rendering model dbt_malder.stg_accounts
+14:50:07.541956 [info ]: Started seed dbt_malder.raw_accounts
+14:50:07.541967 [debug]: Started rendering seed dbt_malder.raw_accounts
+14:50:07.541991 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_trades [success]
+14:50:07.542008 [info ]:  Succeeded seed  dbt_malder.raw_trades (table) [5 of 45 in 0.00s]
+14:50:07.542035 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_security_prices [success]
+14:50:07.542045 [info ]:  Succeeded seed  dbt_malder.raw_security_prices (table) [10 of 45 in 0.00s]
+14:50:07.542057 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_portfolio_positions [success]
+14:50:07.542065 [info ]:  Succeeded seed  dbt_malder.raw_portfolio_positions (table) [12 of 45 in 0.00s]
+14:50:07.542077 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_portfolio_valuations [success]
+14:50:07.542087 [info ]:  Succeeded seed  dbt_malder.raw_portfolio_valuations (table) [16 of 45 in 0.00s]
+14:50:07.542102 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_management_fees [success]
+14:50:07.542113 [info ]:  Succeeded seed  dbt_malder.raw_management_fees (table) [19 of 45 in 0.00s]
+14:50:07.542128 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_cash_flows [success]
+14:50:07.542143 [info ]:  Succeeded seed  dbt_malder.raw_cash_flows (table) [24 of 45 in 0.00s]
+14:50:07.542162 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_benchmark_returns [success]
+14:50:07.542168 [info ]:  Succeeded seed  dbt_malder.raw_benchmark_returns (table) [27 of 45 in 0.00s]
+14:50:07.542172 [debug]: Compiled SQL for node model.investment_analytics.stg_security_prices at target/.lsp/compiled/investment_analytics/models/staging/stg_security_prices.sql
+14:50:07.542207 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_securities [success]
+14:50:07.542228 [info ]:  Succeeded seed  dbt_malder.raw_securities (table) [30 of 45 in 0.00s]
+14:50:07.542239 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_portfolios [success]
+14:50:07.542246 [info ]:  Succeeded seed  dbt_malder.raw_portfolios (table) [33 of 45 in 0.00s]
+14:50:07.542254 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_clients [success]
+14:50:07.542261 [info ]:  Succeeded seed  dbt_malder.raw_clients (table) [36 of 45 in 0.00s]
+14:50:07.542261 [debug]: Compiled SQL for node model.investment_analytics.int_positions_valued at target/.lsp/compiled/investment_analytics/models/intermediate/int_positions_valued.sql
+14:50:07.542271 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_security_prices [success]
+14:50:07.542272 [debug]: Compiled SQL for node model.investment_analytics.stg_portfolio_positions at target/.lsp/compiled/investment_analytics/models/staging/stg_portfolio_positions.sql
+14:50:07.542308 [info ]: Started analyzing (32 nodes)
+14:50:07.542329 [debug]: Started analyzing model dbt_malder.fct_security_prices
+14:50:07.542334 [debug]: Compiled SQL for node model.investment_analytics.int_portfolio_daily_returns at target/.lsp/compiled/investment_analytics/models/intermediate/int_portfolio_daily_returns.sql
+14:50:07.542359 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_trades [success]
+14:50:07.542359 [debug]: Compiled SQL for node model.investment_analytics.fct_portfolio_daily at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_portfolio_daily.sql
+14:50:07.542377 [debug]: Started analyzing model dbt_malder.stg_trades
+14:50:07.542375 [debug]: Compiled SQL for node model.investment_analytics.stg_portfolio_valuations at target/.lsp/compiled/investment_analytics/models/staging/stg_portfolio_valuations.sql
+14:50:07.542398 [debug]: Finished rendering [  0.00s] model dbt_malder.int_trades_enriched [success]
+14:50:07.542411 [debug]: Started analyzing model dbt_malder.int_trades_enriched
+14:50:07.542429 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_benchmarks [success]
+14:50:07.542441 [info ]:  Succeeded seed  dbt_malder.raw_benchmarks (table) [39 of 45 in 0.00s]
+14:50:07.542475 [debug]: Finished rendering [  0.00s] model dbt_malder.metricflow_time_spine [success]
+14:50:07.542516 [debug]: Started analyzing model dbt_malder.metricflow_time_spine
+14:50:07.542560 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_trades [success]
+14:50:07.542572 [debug]: Started analyzing model dbt_malder.fct_trades
+14:50:07.542593 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_positions [success]
+14:50:07.542606 [debug]: Started analyzing model dbt_malder.fct_positions
+14:50:07.542622 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_advisors [success]
+14:50:07.542634 [info ]:  Succeeded seed  dbt_malder.raw_advisors (table) [42 of 45 in 0.00s]
+14:50:07.542638 [debug]: Compiled SQL for node model.investment_analytics.stg_management_fees at target/.lsp/compiled/investment_analytics/models/staging/stg_management_fees.sql
+14:50:07.542652 [debug]: Compiled SQL for node model.investment_analytics.fct_management_fees at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_management_fees.sql
+14:50:07.542680 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_security_prices [success]
+14:50:07.542699 [debug]: Started analyzing model dbt_malder.stg_security_prices
+14:50:07.542720 [debug]: Finished rendering [  0.00s] model dbt_malder.int_positions_valued [success]
+14:50:07.542734 [debug]: Started analyzing model dbt_malder.int_positions_valued
+14:50:07.542741 [debug]: Compiled SQL for node model.investment_analytics.int_portfolio_context at target/.lsp/compiled/investment_analytics/models/intermediate/int_portfolio_context.sql
+14:50:07.542747 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_portfolio_positions [success]
+14:50:07.542742 [debug]: Compiled SQL for node model.investment_analytics.fct_cash_flows at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_cash_flows.sql
+14:50:07.542787 [debug]: Started analyzing model dbt_malder.stg_portfolio_positions
+14:50:07.542784 [debug]: Compiled SQL for node model.investment_analytics.stg_cash_flows at target/.lsp/compiled/investment_analytics/models/staging/stg_cash_flows.sql
+14:50:07.542827 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_accounts [success]
+14:50:07.542836 [info ]:  Succeeded seed  dbt_malder.raw_accounts (table) [45 of 45 in 0.00s]
+14:50:07.542860 [debug]: Finished rendering [  0.00s] model dbt_malder.int_portfolio_daily_returns [success]
+14:50:07.542879 [debug]: Started analyzing model dbt_malder.int_portfolio_daily_returns
+14:50:07.542895 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_portfolio_daily [success]
+14:50:07.542901 [debug]: Compiled SQL for node model.investment_analytics.int_cash_flows_classified at target/.lsp/compiled/investment_analytics/models/intermediate/int_cash_flows_classified.sql
+14:50:07.542910 [debug]: Started analyzing model dbt_malder.fct_portfolio_daily
+14:50:07.542927 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_portfolio_valuations [success]
+14:50:07.542959 [debug]: Started analyzing model dbt_malder.stg_portfolio_valuations
+14:50:07.542974 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_management_fees [success]
+14:50:07.542983 [debug]: Started analyzing model dbt_malder.stg_management_fees
+14:50:07.543028 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_management_fees [success]
+14:50:07.543042 [debug]: Started analyzing model dbt_malder.fct_management_fees
+14:50:07.543053 [debug]: Finished rendering [  0.00s] model dbt_malder.int_portfolio_context [success]
+14:50:07.543058 [debug]: Started analyzing model dbt_malder.int_portfolio_context
+14:50:07.543083 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_cash_flows [success]
+14:50:07.543095 [debug]: Started analyzing model dbt_malder.fct_cash_flows
+14:50:07.543108 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_cash_flows [success]
+14:50:07.543116 [debug]: Started analyzing model dbt_malder.stg_cash_flows
+14:50:07.543127 [debug]: Finished rendering [  0.00s] model dbt_malder.int_cash_flows_classified [success]
+14:50:07.543134 [debug]: Compiled SQL for node model.investment_analytics.fct_benchmark_daily at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_benchmark_daily.sql
+14:50:07.543141 [debug]: Started analyzing model dbt_malder.int_cash_flows_classified
+14:50:07.543156 [debug]: Compiled SQL for node model.investment_analytics.stg_benchmark_returns at target/.lsp/compiled/investment_analytics/models/staging/stg_benchmark_returns.sql
+14:50:07.543260 [debug]: Compiled SQL for node model.investment_analytics.dim_securities at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_securities.sql
+14:50:07.543274 [debug]: Compiled SQL for node model.investment_analytics.stg_securities at target/.lsp/compiled/investment_analytics/models/staging/stg_securities.sql
+14:50:07.543277 [debug]: Compiled SQL for node model.investment_analytics.dim_portfolios at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_portfolios.sql
+14:50:07.543419 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_benchmark_returns [success]
+14:50:07.543423 [debug]: Compiled SQL for node model.investment_analytics.stg_portfolios at target/.lsp/compiled/investment_analytics/models/staging/stg_portfolios.sql
+14:50:07.543486 [debug]: Started analyzing model dbt_malder.stg_benchmark_returns
+14:50:07.543514 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_benchmark_daily [success]
+14:50:07.543535 [debug]: Started analyzing model dbt_malder.fct_benchmark_daily
+14:50:07.543563 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_securities [success]
+14:50:07.543582 [debug]: Started analyzing model dbt_malder.stg_securities
+14:50:07.543616 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_securities [success]
+14:50:07.543634 [debug]: Started analyzing model dbt_malder.dim_securities
+14:50:07.543667 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_portfolios [success]
+14:50:07.543683 [debug]: Started analyzing model dbt_malder.dim_portfolios
+14:50:07.543695 [debug]: Compiled SQL for node model.investment_analytics.stg_clients at target/.lsp/compiled/investment_analytics/models/staging/stg_clients.sql
+14:50:07.543719 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_portfolios [success]
+14:50:07.543725 [debug]: Compiled SQL for node model.investment_analytics.dim_clients at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_clients.sql
+14:50:07.543732 [debug]: Started analyzing model dbt_malder.stg_portfolios
+14:50:07.543741 [debug]: Compiled SQL for node model.investment_analytics.stg_benchmarks at target/.lsp/compiled/investment_analytics/models/staging/stg_benchmarks.sql
+14:50:07.543753 [debug]: Compiled SQL for node model.investment_analytics.dim_benchmarks at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_benchmarks.sql
+14:50:07.543780 [debug]: Compiled SQL for node model.investment_analytics.dim_advisors at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_advisors.sql
+14:50:07.543929 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_clients [success]
+14:50:07.543949 [debug]: Compiled SQL for node model.investment_analytics.stg_advisors at target/.lsp/compiled/investment_analytics/models/staging/stg_advisors.sql
+14:50:07.543989 [debug]: Started analyzing model dbt_malder.stg_clients
+14:50:07.544030 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_benchmarks [success]
+14:50:07.544049 [debug]: Started analyzing model dbt_malder.stg_benchmarks
+14:50:07.544076 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_clients [success]
+14:50:07.544092 [debug]: Started analyzing model dbt_malder.dim_clients
+14:50:07.544119 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_benchmarks [success]
+14:50:07.544131 [debug]: Started analyzing model dbt_malder.dim_benchmarks
+14:50:07.544151 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_advisors [success]
+14:50:07.544163 [debug]: Started analyzing model dbt_malder.dim_advisors
+14:50:07.544195 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_advisors [success]
+14:50:07.544195 [debug]: Compiled SQL for node model.investment_analytics.dim_accounts at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_accounts.sql
+14:50:07.544204 [debug]: Started analyzing model dbt_malder.stg_advisors
+14:50:07.544223 [debug]: Compiled SQL for node model.investment_analytics.stg_accounts at target/.lsp/compiled/investment_analytics/models/staging/stg_accounts.sql
+14:50:07.544387 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_accounts [success]
+14:50:07.544420 [debug]: Started analyzing model dbt_malder.dim_accounts
+14:50:07.544502 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_accounts [success]
+14:50:07.544522 [info ]: Finished rendering [  0.00s] (45 nodes, 0 skipped, 0 errors)
+14:50:07.544544 [debug]: Started analyzing model dbt_malder.stg_accounts
+14:50:07.545633 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_accounts [success]
+14:50:07.545663 [info ]:  Succeeded model dbt_malder.dim_accounts (table) [43 of 45 in 0.00s]
+14:50:07.545685 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_advisors [success]
+14:50:07.545697 [info ]:  Succeeded model dbt_malder.dim_advisors (table) [40 of 45 in 0.00s]
+14:50:07.545760 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_benchmarks [success]
+14:50:07.545777 [info ]:  Succeeded model dbt_malder.dim_benchmarks (table) [37 of 45 in 0.00s]
+14:50:07.545804 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_clients [success]
+14:50:07.545817 [info ]:  Succeeded model dbt_malder.dim_clients (table) [34 of 45 in 0.00s]
+14:50:07.545834 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_portfolios [success]
+14:50:07.545842 [info ]:  Succeeded model dbt_malder.dim_portfolios (table) [31 of 45 in 0.00s]
+14:50:07.545858 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_securities [success]
+14:50:07.545891 [info ]:  Succeeded model dbt_malder.dim_securities (table) [28 of 45 in 0.00s]
+14:50:07.546429 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_benchmarks [success]
+14:50:07.546468 [info ]:  Succeeded model dbt_malder.stg_benchmarks (view) [38 of 45 in 0.00s]
+14:50:07.546514 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_clients [success]
+14:50:07.546548 [info ]:  Succeeded model dbt_malder.stg_clients (view) [35 of 45 in 0.00s]
+14:50:07.546577 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_portfolio_positions [success]
+14:50:07.546596 [info ]:  Succeeded model dbt_malder.stg_portfolio_positions (view) [11 of 45 in 0.00s]
+14:50:07.546617 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_benchmark_returns [success]
+14:50:07.546625 [info ]:  Succeeded model dbt_malder.stg_benchmark_returns (view) [26 of 45 in 0.00s]
+14:50:07.546652 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_cash_flows [success]
+14:50:07.546725 [info ]:  Succeeded model dbt_malder.stg_cash_flows (view) [23 of 45 in 0.00s]
+14:50:07.546842 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_portfolio_valuations [success]
+14:50:07.546856 [info ]:  Succeeded model dbt_malder.stg_portfolio_valuations (view) [15 of 45 in 0.00s]
+14:50:07.546873 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_management_fees [success]
+14:50:07.546906 [info ]:  Succeeded model dbt_malder.stg_management_fees (view) [18 of 45 in 0.00s]
+14:50:07.546931 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_portfolios [success]
+14:50:07.546957 [info ]:  Succeeded model dbt_malder.stg_portfolios (view) [32 of 45 in 0.01s]
+14:50:07.546973 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_accounts [success]
+14:50:07.546981 [info ]:  Succeeded model dbt_malder.stg_accounts (view) [44 of 45 in 0.00s]
+14:50:07.546995 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_trades [success]
+14:50:07.547006 [info ]:  Succeeded model dbt_malder.stg_trades (view) [4 of 45 in 0.01s]
+14:50:07.547018 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_securities [success]
+14:50:07.547075 [info ]:  Succeeded model dbt_malder.stg_securities (view) [29 of 45 in 0.01s]
+14:50:07.547096 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_security_prices [success]
+14:50:07.547104 [info ]:  Succeeded model dbt_malder.stg_security_prices (view) [9 of 45 in 0.01s]
+14:50:07.547130 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_advisors [success]
+14:50:07.547170 [info ]:  Succeeded model dbt_malder.stg_advisors (view) [41 of 45 in 0.00s]
+14:50:07.549153 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_cash_flows [success]
+14:50:07.549178 [info ]:  Succeeded model dbt_malder.fct_cash_flows (table) [20 of 45 in 0.01s]
+14:50:07.549201 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_trades [success]
+14:50:07.549215 [info ]:  Succeeded model dbt_malder.fct_trades (table) [2 of 45 in 0.01s]
+14:50:07.549238 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_management_fees [success]
+14:50:07.549251 [info ]:  Succeeded model dbt_malder.fct_management_fees (table) [17 of 45 in 0.01s]
+14:50:07.549384 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_trades_enriched [success]
+14:50:07.549405 [info ]:  Succeeded model dbt_malder.int_trades_enriched (table) [3 of 45 in 0.01s]
+14:50:07.549561 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_portfolio_context [success]
+14:50:07.549591 [info ]:  Succeeded model dbt_malder.int_portfolio_context (table) [21 of 45 in 0.01s]
+14:50:07.550504 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_cash_flows_classified [success]
+14:50:07.550525 [info ]:  Succeeded model dbt_malder.int_cash_flows_classified (table) [22 of 45 in 0.01s]
+14:50:07.551855 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_positions_valued [success]
+14:50:07.551880 [info ]:  Succeeded model dbt_malder.int_positions_valued (table) [8 of 45 in 0.01s]
+14:50:07.551900 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_security_prices [success]
+14:50:07.551910 [info ]:  Succeeded model dbt_malder.fct_security_prices (table) [6 of 45 in 0.01s]
+14:50:07.551926 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_benchmark_daily [success]
+14:50:07.551933 [info ]:  Succeeded model dbt_malder.fct_benchmark_daily (table) [25 of 45 in 0.01s]
+14:50:07.551947 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_portfolio_daily_returns [success]
+14:50:07.551956 [info ]:  Succeeded model dbt_malder.int_portfolio_daily_returns (table) [14 of 45 in 0.01s]
+14:50:07.552493 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_portfolio_daily [success]
+14:50:07.552520 [info ]:  Succeeded model dbt_malder.fct_portfolio_daily (table) [13 of 45 in 0.01s]
+14:50:07.552712 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_positions [success]
+14:50:07.552739 [info ]:  Succeeded model dbt_malder.fct_positions (table) [7 of 45 in 0.01s]
+14:50:07.553201 [debug]: Finished analyzing [  0.01s] model dbt_malder.metricflow_time_spine [success]
+14:50:07.553227 [info ]: Finished analyzing [  0.01s] (32 nodes, 0 skipped, 0 errors)
+14:50:07.553236 [info ]:  Succeeded model dbt_malder.metricflow_time_spine (table) [1 of 45 in 0.01s]
+14:50:07.559144 [info ]: Started scheduling
+14:50:07.559231 [info ]: Finished scheduling [  0.00s]
+14:50:07.559359 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'default' [411ms]
+Processed: 32 models | 13 seeds
+Summary: 45 total | 45 success
+14:50:07.559457 [info ]: Cached model count updated: 32 models (accurate)
+==================== 2026-12-09T14:52:58.280122Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-12-09T14:52:58.280282Z | 961a7c93-8fb2-4294-b7ac-f4b22865e1c2 ====================
+14:52:58.280307 [info ]: Starting dbt LSP server
+14:52:58.280332 [info ]: Connecting to LSP client on port 53237
+14:52:58.280671 [info ]: Successfully connected to LSP client
+14:52:58.280705 [info ]: Creating LSP service...
+14:52:58.281717 [info ]: Creating LSP server...
+14:52:58.281729 [info ]: Starting LSP server...
+==================== 2026-12-09T14:52:58.517699Z | e7d8d745-7643-4f0c-aec9-96da296fd572 ====================
+14:52:58.517819 [info ]: Started loading project
+14:52:58.518716 [info ]: Loading ~/.dbt/profiles.yml
+14:52:58.529357 [debug]:    Started loading packages
+14:52:58.531242 [debug]:     Loaded [  0.00s] packages
+14:52:58.532130 [info ]: Finished loading project [  0.01s]
+14:52:58.532404 [info ]: Started parsing (40 nodes)
+14:52:58.571708 [debug]: Finished parsing models/intermediate/_models.yml [  0.00s]
+14:52:58.571821 [debug]: Finished parsing models/marts/_models.yml [  0.00s]
+14:52:58.571878 [debug]:    Started building model nodes
+14:52:58.571901 [debug]:   Finished [  0.00s] building model nodes
+14:52:58.572008 [debug]: Finished parsing models/marts/dimensions/_models.yml [  0.00s]
+14:52:58.572242 [debug]:    Started building model nodes
+14:52:58.572262 [debug]:   Finished [  0.00s] building model nodes
+14:52:58.572338 [debug]:    Started resolving data tests
+14:52:58.572373 [debug]:   Finished [  0.00s] resolving data tests
+14:52:58.572743 [debug]: Finished parsing models/marts/facts/_models.yml [  0.00s]
+14:52:58.572940 [debug]:    Started resolving data tests
+14:52:58.572971 [debug]:   Finished [  0.00s] resolving data tests
+14:52:58.573450 [debug]: Finished parsing models/marts/semantic/_metrics.yml [  0.00s]
+14:52:58.574545 [warn ]: [SemanticModelDeprecated (dbt1157)]: The package 'investment_analytics' defines semantic models and metrics using the legacy YAML. Please migrate to the new YAML to use the semantic layer with dbt.
+14:52:58.574604 [debug]: Finished parsing models/marts/semantic/_semantic_models.yml [  0.00s]
+14:52:58.574880 [debug]: Finished parsing models/staging/_models.yml [  0.00s]
+14:52:58.576241 [debug]: Finished parsing seeds/_seeds.yml [  0.00s]
+14:52:58.589396 [debug]: Finished parsing models/intermediate/int_cash_flows_classified.sql [  0.00s]
+14:52:58.589774 [debug]: Finished parsing models/intermediate/int_portfolio_context.sql [  0.00s]
+14:52:58.590146 [debug]: Finished parsing models/intermediate/int_portfolio_daily_returns.sql [  0.00s]
+14:52:58.590517 [debug]: Finished parsing models/intermediate/int_positions_valued.sql [  0.00s]
+14:52:58.590845 [debug]: Finished parsing models/intermediate/int_trades_enriched.sql [  0.00s]
+14:52:58.591155 [debug]: Finished parsing models/marts/dimensions/dim_accounts.sql [  0.00s]
+14:52:58.591474 [debug]: Finished parsing models/marts/dimensions/dim_advisors.sql [  0.00s]
+14:52:58.591791 [debug]: Finished parsing models/marts/dimensions/dim_benchmarks.sql [  0.00s]
+14:52:58.592099 [debug]: Finished parsing models/marts/dimensions/dim_clients.sql [  0.00s]
+14:52:58.592430 [debug]: Finished parsing models/marts/dimensions/dim_portfolios.sql [  0.00s]
+14:52:58.592772 [debug]: Finished parsing models/marts/dimensions/dim_securities.sql [  0.00s]
+14:52:58.593189 [debug]: Finished parsing models/marts/facts/fct_benchmark_daily.sql [  0.00s]
+14:52:58.593772 [debug]: Finished parsing models/marts/facts/fct_cash_flows.sql [  0.00s]
+14:52:58.594490 [debug]: Finished parsing models/marts/facts/fct_management_fees.sql [  0.00s]
+14:52:58.594988 [debug]: Finished parsing models/marts/facts/fct_portfolio_daily.sql [  0.00s]
+14:52:58.595387 [debug]: Finished parsing models/marts/facts/fct_positions.sql [  0.00s]
+14:52:58.595916 [debug]: Finished parsing models/marts/facts/fct_security_prices.sql [  0.00s]
+14:52:58.596295 [debug]: Finished parsing models/marts/facts/fct_trades.sql [  0.00s]
+14:52:58.596590 [debug]: Finished parsing models/marts/metricflow_time_spine.sql [  0.00s]
+14:52:58.596978 [debug]: Finished parsing models/staging/stg_accounts.sql [  0.00s]
+14:52:58.597303 [debug]: Finished parsing models/staging/stg_advisors.sql [  0.00s]
+14:52:58.597748 [debug]: Finished parsing models/staging/stg_benchmark_returns.sql [  0.00s]
+14:52:58.598130 [debug]: Finished parsing models/staging/stg_benchmarks.sql [  0.00s]
+14:52:58.598490 [debug]: Finished parsing models/staging/stg_cash_flows.sql [  0.00s]
+14:52:58.598855 [debug]: Finished parsing models/staging/stg_clients.sql [  0.00s]
+14:52:58.599255 [debug]: Finished parsing models/staging/stg_management_fees.sql [  0.00s]
+14:52:58.599602 [debug]: Finished parsing models/staging/stg_portfolio_positions.sql [  0.00s]
+14:52:58.599984 [debug]: Finished parsing models/staging/stg_portfolio_valuations.sql [  0.00s]
+14:52:58.600348 [debug]: Finished parsing models/staging/stg_portfolios.sql [  0.00s]
+14:52:58.600716 [debug]: Finished parsing models/staging/stg_securities.sql [  0.00s]
+14:52:58.601073 [debug]: Finished parsing models/staging/stg_security_prices.sql [  0.00s]
+14:52:58.601953 [debug]:    Started building model nodes
+14:52:58.612589 [debug]:   Finished [  0.01s] building model nodes
+14:52:58.613093 [debug]:    Started resolving data tests
+14:52:58.613123 [debug]:   Finished [  0.00s] resolving data tests
+14:52:58.613216 [debug]: Finished parsing models/staging/stg_trades.sql [  0.01s]
+14:52:58.614020 [debug]:    Started typechecking macros
+14:52:58.694106 [debug]:   Finished [  0.08s] typechecking macros
+14:52:58.695270 [info ]: Finished parsing [  0.16s] (40 nodes, 0 skipped, 0 errors)
+14:52:58.695423 [debug]: dbt State service disabled by configuration; executing normally
+14:52:58.695724 [info ]: Cached model count updated: 32 models (estimate)
+14:52:58.695735 [info ]: Cached model count updated: 32 models (accurate)
+14:52:58.695802 [info ]: Started scheduling
+14:52:58.695891 [info ]: Finished scheduling [  0.00s]
+14:52:58.695903 [debug]: Compilation - 0 nodes selected: {}
+14:52:58.695931 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:52:58.695946 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:52:58.695954 [info ]: Started scheduling
+14:52:58.696148 [info ]: Finished scheduling [  0.00s]
+14:52:58.698312 [info ]: Started building task graph
+14:52:58.698340 [info ]: Finished building task graph [  0.00s]
+14:52:58.704325 [info ]: Started scheduling
+14:52:58.704505 [info ]: Finished scheduling [  0.00s]
+14:52:58.704629 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'default' [186ms]
+14:52:58.704698 [info ]: Cached model count updated: 32 models (accurate)
+==================== 2026-12-09T14:53:41.074067Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-12-09T14:53:41.074241Z | 761d478b-d21e-484f-a012-67395ed7a489 ====================
+14:53:41.074271 [info ]: Starting dbt LSP server
+14:53:41.074294 [info ]: Connecting to LSP client on port 42417
+14:53:41.074664 [info ]: Successfully connected to LSP client
+14:53:41.074691 [info ]: Creating LSP service...
+14:53:41.075794 [info ]: Creating LSP server...
+14:53:41.075810 [info ]: Starting LSP server...
+==================== 2026-12-09T14:53:41.307723Z | 661b3dac-8c82-4dc5-bbe5-b3a3dbba47dd ====================
+14:53:41.307840 [info ]: Started loading project
+14:53:41.308595 [info ]: Loading ~/.dbt/profiles.yml
+14:53:41.318834 [debug]:    Started loading packages
+14:53:41.320650 [debug]:     Loaded [  0.00s] packages
+14:53:41.321241 [info ]: Finished loading project [  0.01s]
+14:53:41.321530 [info ]: Started parsing (40 nodes)
+14:53:41.358485 [debug]: Finished parsing models/intermediate/_models.yml [  0.00s]
+14:53:41.358592 [debug]: Finished parsing models/marts/_models.yml [  0.00s]
+14:53:41.358747 [debug]:    Started building model nodes
+14:53:41.358768 [debug]:   Finished [  0.00s] building model nodes
+14:53:41.358779 [debug]: Finished parsing models/marts/dimensions/_models.yml [  0.00s]
+14:53:41.358868 [debug]:    Started building model nodes
+14:53:41.358884 [debug]:   Finished [  0.00s] building model nodes
+14:53:41.359266 [debug]:    Started resolving data tests
+14:53:41.359295 [debug]:   Finished [  0.00s] resolving data tests
+14:53:41.359341 [debug]:    Started resolving data tests
+14:53:41.359365 [debug]:   Finished [  0.00s] resolving data tests
+14:53:41.359480 [debug]: Finished parsing models/marts/facts/_models.yml [  0.00s]
+14:53:41.360231 [debug]: Finished parsing models/marts/semantic/_metrics.yml [  0.00s]
+14:53:41.361253 [warn ]: [SemanticModelDeprecated (dbt1157)]: The package 'investment_analytics' defines semantic models and metrics using the legacy YAML. Please migrate to the new YAML to use the semantic layer with dbt.
+14:53:41.361316 [debug]: Finished parsing models/marts/semantic/_semantic_models.yml [  0.00s]
+14:53:41.361607 [debug]: Finished parsing models/staging/_models.yml [  0.00s]
+14:53:41.362937 [debug]: Finished parsing seeds/_seeds.yml [  0.00s]
+14:53:41.376793 [debug]: Finished parsing models/intermediate/int_cash_flows_classified.sql [  0.00s]
+14:53:41.377173 [debug]: Finished parsing models/intermediate/int_portfolio_context.sql [  0.00s]
+14:53:41.377538 [debug]: Finished parsing models/intermediate/int_portfolio_daily_returns.sql [  0.00s]
+14:53:41.377885 [debug]: Finished parsing models/intermediate/int_positions_valued.sql [  0.00s]
+14:53:41.378219 [debug]: Finished parsing models/intermediate/int_trades_enriched.sql [  0.00s]
+14:53:41.378552 [debug]: Finished parsing models/marts/dimensions/dim_accounts.sql [  0.00s]
+14:53:41.378908 [debug]: Finished parsing models/marts/dimensions/dim_advisors.sql [  0.00s]
+14:53:41.379225 [debug]: Finished parsing models/marts/dimensions/dim_benchmarks.sql [  0.00s]
+14:53:41.379534 [debug]: Finished parsing models/marts/dimensions/dim_clients.sql [  0.00s]
+14:53:41.379839 [debug]: Finished parsing models/marts/dimensions/dim_portfolios.sql [  0.00s]
+14:53:41.380175 [debug]: Finished parsing models/marts/dimensions/dim_securities.sql [  0.00s]
+14:53:41.380592 [debug]: Finished parsing models/marts/facts/fct_benchmark_daily.sql [  0.00s]
+14:53:41.381015 [debug]: Finished parsing models/marts/facts/fct_cash_flows.sql [  0.00s]
+14:53:41.381457 [debug]: Finished parsing models/marts/facts/fct_management_fees.sql [  0.00s]
+14:53:41.381937 [debug]: Finished parsing models/marts/facts/fct_portfolio_daily.sql [  0.00s]
+14:53:41.382488 [debug]: Finished parsing models/marts/facts/fct_positions.sql [  0.00s]
+14:53:41.383030 [debug]: Finished parsing models/marts/facts/fct_security_prices.sql [  0.00s]
+14:53:41.383440 [debug]: Finished parsing models/marts/facts/fct_trades.sql [  0.00s]
+14:53:41.383774 [debug]: Finished parsing models/marts/metricflow_time_spine.sql [  0.00s]
+14:53:41.384104 [debug]: Finished parsing models/staging/stg_accounts.sql [  0.00s]
+14:53:41.384563 [debug]: Finished parsing models/staging/stg_advisors.sql [  0.00s]
+14:53:41.384940 [debug]: Finished parsing models/staging/stg_benchmark_returns.sql [  0.00s]
+14:53:41.385332 [debug]: Finished parsing models/staging/stg_benchmarks.sql [  0.00s]
+14:53:41.385705 [debug]: Finished parsing models/staging/stg_cash_flows.sql [  0.00s]
+14:53:41.386041 [debug]: Finished parsing models/staging/stg_clients.sql [  0.00s]
+14:53:41.386449 [debug]: Finished parsing models/staging/stg_management_fees.sql [  0.00s]
+14:53:41.386887 [debug]: Finished parsing models/staging/stg_portfolio_positions.sql [  0.00s]
+14:53:41.387253 [debug]: Finished parsing models/staging/stg_portfolio_valuations.sql [  0.00s]
+14:53:41.387628 [debug]: Finished parsing models/staging/stg_portfolios.sql [  0.00s]
+14:53:41.387997 [debug]: Finished parsing models/staging/stg_securities.sql [  0.00s]
+14:53:41.388380 [debug]: Finished parsing models/staging/stg_security_prices.sql [  0.00s]
+14:53:41.389139 [debug]:    Started building model nodes
+14:53:41.399638 [debug]:   Finished [  0.01s] building model nodes
+14:53:41.400047 [debug]:    Started resolving data tests
+14:53:41.400071 [debug]:   Finished [  0.00s] resolving data tests
+14:53:41.400163 [debug]: Finished parsing models/staging/stg_trades.sql [  0.01s]
+14:53:41.400964 [debug]:    Started typechecking macros
+14:53:41.480062 [debug]:   Finished [  0.08s] typechecking macros
+14:53:41.481292 [info ]: Finished parsing [  0.16s] (40 nodes, 0 skipped, 0 errors)
+14:53:41.481443 [debug]: dbt State service disabled by configuration; executing normally
+14:53:41.481803 [info ]: Cached model count updated: 32 models (estimate)
+14:53:41.481815 [info ]: Cached model count updated: 32 models (accurate)
+14:53:41.481886 [info ]: Started scheduling
+14:53:41.481995 [info ]: Finished scheduling [  0.00s]
+14:53:41.482012 [debug]: Compilation - 0 nodes selected: {}
+14:53:41.482041 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+14:53:41.482055 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+14:53:41.482064 [info ]: Started scheduling
+14:53:41.482338 [info ]: Finished scheduling [  0.00s]
+14:53:41.485170 [info ]: Started building task graph
+14:53:41.485201 [info ]: Finished building task graph [  0.00s]
+14:53:41.492039 [info ]: Started scheduling
+14:53:41.492093 [info ]: Finished scheduling [  0.00s]
+14:53:41.492209 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'default' [184ms]
+14:53:41.492294 [info ]: Cached model count updated: 32 models (accurate)
+==================== 2026-12-09T14:53:43.847771Z | bc6819be-7e17-423e-a091-0821bde6730e ====================
+14:53:43.847835 [info ]: Started loading project
+14:53:43.848174 [info ]: Loading ~/.dbt/profiles.yml
+14:53:43.852217 [info ]: Finished loading project [  0.00s]
+14:53:43.879392 [info ]: Cached model count updated: 32 models (estimate)
+14:53:43.879417 [info ]: Cached model count updated: 32 models (accurate)
+14:53:43.879482 [info ]: Started scheduling
+14:53:43.879766 [info ]: Finished scheduling [  0.00s]
+14:53:43.879810 [debug]: Compilation - 45 nodes selected: {"model.investment_analytics.dim_accounts", "model.investment_analytics.dim_advisors", "model.investment_analytics.dim_benchmarks", "model.investment_analytics.dim_clients", "model.investment_analytics.dim_portfolios", "model.investment_analytics.dim_securities", "model.investment_analytics.fct_benchmark_daily", "model.investment_analytics.fct_cash_flows", "model.investment_analytics.fct_management_fees", "model.investment_analytics.fct_portfolio_daily", "model.investment_analytics.fct_positions", "model.investment_analytics.fct_security_prices", "model.investment_analytics.fct_trades", "model.investment_analytics.int_cash_flows_classified", "model.investment_analytics.int_portfolio_context", "model.investment_analytics.int_portfolio_daily_returns", "model.investment_analytics.int_positions_valued", "model.investment_analytics.int_trades_enriched", "model.investment_analytics.metricflow_time_spine", "model.investment_analytics.stg_accounts", "model.investment_analytics.stg_advisors", "model.investment_analytics.stg_benchmark_returns", "model.investment_analytics.stg_benchmarks", "model.investment_analytics.stg_cash_flows", "model.investment_analytics.stg_clients", "model.investment_analytics.stg_management_fees", "model.investment_analytics.stg_portfolio_positions", "model.investment_analytics.stg_portfolio_valuations", "model.investment_analytics.stg_portfolios", "model.investment_analytics.stg_securities", "model.investment_analytics.stg_security_prices", "model.investment_analytics.stg_trades", "seed.investment_analytics.raw_accounts", "seed.investment_analytics.raw_advisors", "seed.investment_analytics.raw_benchmark_returns", "seed.investment_analytics.raw_benchmarks", "seed.investment_analytics.raw_cash_flows", "seed.investment_analytics.raw_clients", "seed.investment_analytics.raw_management_fees", "seed.investment_analytics.raw_portfolio_positions", "seed.investment_analytics.raw_portfolio_valuations", "seed.investment_analytics.raw_portfolios", "seed.investment_analytics.raw_securities", "seed.investment_analytics.raw_security_prices", "seed.investment_analytics.raw_trades"}
+14:53:43.881993 [info ]: Started building task graph
+14:53:43.882244 [info ]: Finished building task graph [  0.00s]
+14:53:44.268697 [info ]: Started rendering (45 nodes)
+14:53:44.268734 [info ]: Started model dbt_malder.metricflow_time_spine
+14:53:44.268766 [debug]: Started rendering model dbt_malder.metricflow_time_spine
+14:53:44.268790 [info ]: Started model dbt_malder.fct_trades
+14:53:44.268800 [debug]: Started rendering model dbt_malder.fct_trades
+14:53:44.268809 [info ]: Started model dbt_malder.int_trades_enriched
+14:53:44.268815 [debug]: Started rendering model dbt_malder.int_trades_enriched
+14:53:44.268830 [info ]: Started model dbt_malder.stg_trades
+14:53:44.268836 [debug]: Started rendering model dbt_malder.stg_trades
+14:53:44.268850 [info ]: Started seed dbt_malder.raw_trades
+14:53:44.268861 [debug]: Started rendering seed dbt_malder.raw_trades
+14:53:44.268870 [info ]: Started model dbt_malder.fct_security_prices
+14:53:44.268876 [debug]: Started rendering model dbt_malder.fct_security_prices
+14:53:44.268885 [info ]: Started model dbt_malder.fct_positions
+14:53:44.268894 [debug]: Started rendering model dbt_malder.fct_positions
+14:53:44.268904 [info ]: Started model dbt_malder.int_positions_valued
+14:53:44.268914 [debug]: Started rendering model dbt_malder.int_positions_valued
+14:53:44.268936 [info ]: Started model dbt_malder.stg_security_prices
+14:53:44.268951 [debug]: Started rendering model dbt_malder.stg_security_prices
+14:53:44.268966 [info ]: Started seed dbt_malder.raw_security_prices
+14:53:44.268980 [debug]: Started rendering seed dbt_malder.raw_security_prices
+14:53:44.268998 [info ]: Started model dbt_malder.stg_portfolio_positions
+14:53:44.269018 [debug]: Started rendering model dbt_malder.stg_portfolio_positions
+14:53:44.269038 [info ]: Started seed dbt_malder.raw_portfolio_positions
+14:53:44.269056 [debug]: Started rendering seed dbt_malder.raw_portfolio_positions
+14:53:44.269070 [info ]: Started model dbt_malder.fct_portfolio_daily
+14:53:44.269075 [debug]: Started rendering model dbt_malder.fct_portfolio_daily
+14:53:44.269087 [info ]: Started model dbt_malder.int_portfolio_daily_returns
+14:53:44.269102 [debug]: Started rendering model dbt_malder.int_portfolio_daily_returns
+14:53:44.269121 [info ]: Started model dbt_malder.stg_portfolio_valuations
+14:53:44.269138 [debug]: Started rendering model dbt_malder.stg_portfolio_valuations
+14:53:44.269171 [info ]: Started seed dbt_malder.raw_portfolio_valuations
+14:53:44.269180 [debug]: Started rendering seed dbt_malder.raw_portfolio_valuations
+14:53:44.269191 [info ]: Started model dbt_malder.fct_management_fees
+14:53:44.269199 [debug]: Started rendering model dbt_malder.fct_management_fees
+14:53:44.269208 [info ]: Started model dbt_malder.stg_management_fees
+14:53:44.269217 [debug]: Started rendering model dbt_malder.stg_management_fees
+14:53:44.269227 [info ]: Started seed dbt_malder.raw_management_fees
+14:53:44.269236 [debug]: Started rendering seed dbt_malder.raw_management_fees
+14:53:44.269247 [info ]: Started model dbt_malder.fct_cash_flows
+14:53:44.269254 [debug]: Started rendering model dbt_malder.fct_cash_flows
+14:53:44.269268 [info ]: Started model dbt_malder.int_portfolio_context
+14:53:44.269277 [debug]: Started rendering model dbt_malder.int_portfolio_context
+14:53:44.269291 [info ]: Started model dbt_malder.int_cash_flows_classified
+14:53:44.269298 [debug]: Started rendering model dbt_malder.int_cash_flows_classified
+14:53:44.269306 [info ]: Started model dbt_malder.stg_cash_flows
+14:53:44.269315 [debug]: Started rendering model dbt_malder.stg_cash_flows
+14:53:44.269326 [info ]: Started seed dbt_malder.raw_cash_flows
+14:53:44.269335 [debug]: Started rendering seed dbt_malder.raw_cash_flows
+14:53:44.269344 [info ]: Started model dbt_malder.fct_benchmark_daily
+14:53:44.269349 [debug]: Started rendering model dbt_malder.fct_benchmark_daily
+14:53:44.269362 [info ]: Started model dbt_malder.stg_benchmark_returns
+14:53:44.269366 [debug]: Started rendering model dbt_malder.stg_benchmark_returns
+14:53:44.269381 [info ]: Started seed dbt_malder.raw_benchmark_returns
+14:53:44.269389 [debug]: Started rendering seed dbt_malder.raw_benchmark_returns
+14:53:44.269399 [info ]: Started model dbt_malder.dim_securities
+14:53:44.269405 [debug]: Started rendering model dbt_malder.dim_securities
+14:53:44.269424 [info ]: Started model dbt_malder.stg_securities
+14:53:44.269433 [debug]: Started rendering model dbt_malder.stg_securities
+14:53:44.269449 [info ]: Started seed dbt_malder.raw_securities
+14:53:44.269458 [debug]: Started rendering seed dbt_malder.raw_securities
+14:53:44.269466 [info ]: Started model dbt_malder.dim_portfolios
+14:53:44.269472 [debug]: Started rendering model dbt_malder.dim_portfolios
+14:53:44.269488 [info ]: Started model dbt_malder.stg_portfolios
+14:53:44.269495 [debug]: Started rendering model dbt_malder.stg_portfolios
+14:53:44.269506 [info ]: Started seed dbt_malder.raw_portfolios
+14:53:44.269511 [debug]: Started rendering seed dbt_malder.raw_portfolios
+14:53:44.269523 [info ]: Started model dbt_malder.dim_clients
+14:53:44.269533 [debug]: Started rendering model dbt_malder.dim_clients
+14:53:44.269547 [info ]: Started model dbt_malder.stg_clients
+14:53:44.269561 [debug]: Started rendering model dbt_malder.stg_clients
+14:53:44.269569 [info ]: Started seed dbt_malder.raw_clients
+14:53:44.269576 [debug]: Started rendering seed dbt_malder.raw_clients
+14:53:44.269599 [info ]: Started model dbt_malder.dim_benchmarks
+14:53:44.269607 [debug]: Started rendering model dbt_malder.dim_benchmarks
+14:53:44.269623 [info ]: Started model dbt_malder.stg_benchmarks
+14:53:44.269641 [debug]: Started rendering model dbt_malder.stg_benchmarks
+14:53:44.269644 [debug]: Compiled SQL for node model.investment_analytics.int_trades_enriched at target/.lsp/compiled/investment_analytics/models/intermediate/int_trades_enriched.sql
+14:53:44.269644 [debug]: Compiled SQL for node model.investment_analytics.metricflow_time_spine at target/.lsp/compiled/investment_analytics/models/marts/metricflow_time_spine.sql
+14:53:44.269659 [info ]: Started seed dbt_malder.raw_benchmarks
+14:53:44.269659 [debug]: Compiled SQL for node model.investment_analytics.stg_trades at target/.lsp/compiled/investment_analytics/models/staging/stg_trades.sql
+14:53:44.269688 [debug]: Compiled SQL for node model.investment_analytics.int_positions_valued at target/.lsp/compiled/investment_analytics/models/intermediate/int_positions_valued.sql
+14:53:44.269727 [debug]: Started rendering seed dbt_malder.raw_benchmarks
+14:53:44.269731 [debug]: Compiled SQL for node model.investment_analytics.fct_security_prices at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_security_prices.sql
+14:53:44.269782 [info ]: Started model dbt_malder.dim_advisors
+14:53:44.269782 [debug]: Compiled SQL for node model.investment_analytics.fct_trades at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_trades.sql
+14:53:44.269804 [debug]: Started rendering model dbt_malder.dim_advisors
+14:53:44.269827 [info ]: Started model dbt_malder.stg_advisors
+14:53:44.269846 [debug]: Started rendering model dbt_malder.stg_advisors
+14:53:44.269880 [info ]: Started seed dbt_malder.raw_advisors
+14:53:44.269913 [debug]: Started rendering seed dbt_malder.raw_advisors
+14:53:44.269928 [info ]: Started model dbt_malder.dim_accounts
+14:53:44.269934 [debug]: Started rendering model dbt_malder.dim_accounts
+14:53:44.269942 [info ]: Started model dbt_malder.stg_accounts
+14:53:44.269951 [debug]: Started rendering model dbt_malder.stg_accounts
+14:53:44.269970 [info ]: Started seed dbt_malder.raw_accounts
+14:53:44.269980 [debug]: Started rendering seed dbt_malder.raw_accounts
+14:53:44.270003 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_trades [success]
+14:53:44.270017 [info ]:  Succeeded seed  dbt_malder.raw_trades (table) [5 of 45 in 0.00s]
+14:53:44.270038 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_security_prices [success]
+14:53:44.270043 [info ]:  Succeeded seed  dbt_malder.raw_security_prices (table) [10 of 45 in 0.00s]
+14:53:44.270052 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_portfolio_positions [success]
+14:53:44.270056 [info ]:  Succeeded seed  dbt_malder.raw_portfolio_positions (table) [12 of 45 in 0.00s]
+14:53:44.270066 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_portfolio_valuations [success]
+14:53:44.270074 [info ]:  Succeeded seed  dbt_malder.raw_portfolio_valuations (table) [16 of 45 in 0.00s]
+14:53:44.270081 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_management_fees [success]
+14:53:44.270085 [info ]:  Succeeded seed  dbt_malder.raw_management_fees (table) [19 of 45 in 0.00s]
+14:53:44.270094 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_cash_flows [success]
+14:53:44.270103 [info ]:  Succeeded seed  dbt_malder.raw_cash_flows (table) [24 of 45 in 0.00s]
+14:53:44.270109 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_benchmark_returns [success]
+14:53:44.270113 [info ]:  Succeeded seed  dbt_malder.raw_benchmark_returns (table) [27 of 45 in 0.00s]
+14:53:44.270134 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_securities [success]
+14:53:44.270137 [info ]:  Succeeded seed  dbt_malder.raw_securities (table) [30 of 45 in 0.00s]
+14:53:44.270145 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_portfolios [success]
+14:53:44.270151 [info ]:  Succeeded seed  dbt_malder.raw_portfolios (table) [33 of 45 in 0.00s]
+14:53:44.270158 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_clients [success]
+14:53:44.270161 [info ]:  Succeeded seed  dbt_malder.raw_clients (table) [36 of 45 in 0.00s]
+14:53:44.270170 [debug]: Finished rendering [  0.00s] model dbt_malder.metricflow_time_spine [success]
+14:53:44.270205 [info ]: Started analyzing (32 nodes)
+14:53:44.270213 [debug]: Started analyzing model dbt_malder.metricflow_time_spine
+14:53:44.270266 [debug]: Finished rendering [  0.00s] model dbt_malder.int_trades_enriched [success]
+14:53:44.270259 [debug]: Compiled SQL for node model.investment_analytics.stg_security_prices at target/.lsp/compiled/investment_analytics/models/staging/stg_security_prices.sql
+14:53:44.270283 [debug]: Compiled SQL for node model.investment_analytics.fct_positions at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_positions.sql
+14:53:44.270285 [debug]: Started analyzing model dbt_malder.int_trades_enriched
+14:53:44.270319 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_trades [success]
+14:53:44.270341 [debug]: Compiled SQL for node model.investment_analytics.stg_portfolio_positions at target/.lsp/compiled/investment_analytics/models/staging/stg_portfolio_positions.sql
+14:53:44.270344 [debug]: Compiled SQL for node model.investment_analytics.stg_portfolio_valuations at target/.lsp/compiled/investment_analytics/models/staging/stg_portfolio_valuations.sql
+14:53:44.270358 [debug]: Started analyzing model dbt_malder.stg_trades
+14:53:44.270375 [debug]: Finished rendering [  0.00s] model dbt_malder.int_positions_valued [success]
+14:53:44.270388 [debug]: Started analyzing model dbt_malder.int_positions_valued
+14:53:44.270427 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_security_prices [success]
+14:53:44.270428 [debug]: Compiled SQL for node model.investment_analytics.fct_portfolio_daily at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_portfolio_daily.sql
+14:53:44.270446 [debug]: Started analyzing model dbt_malder.fct_security_prices
+14:53:44.270460 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_benchmarks [success]
+14:53:44.270467 [info ]:  Succeeded seed  dbt_malder.raw_benchmarks (table) [39 of 45 in 0.00s]
+14:53:44.270483 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_trades [success]
+14:53:44.270493 [debug]: Started analyzing model dbt_malder.fct_trades
+14:53:44.270515 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_advisors [success]
+14:53:44.270524 [info ]:  Succeeded seed  dbt_malder.raw_advisors (table) [42 of 45 in 0.00s]
+14:53:44.270537 [debug]: Finished rendering [  0.00s] seed dbt_malder.raw_accounts [success]
+14:53:44.270537 [debug]: Compiled SQL for node model.investment_analytics.int_portfolio_daily_returns at target/.lsp/compiled/investment_analytics/models/intermediate/int_portfolio_daily_returns.sql
+14:53:44.270550 [info ]:  Succeeded seed  dbt_malder.raw_accounts (table) [45 of 45 in 0.00s]
+14:53:44.270562 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_security_prices [success]
+14:53:44.270578 [debug]: Started analyzing model dbt_malder.stg_security_prices
+14:53:44.270597 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_positions [success]
+14:53:44.270613 [debug]: Started analyzing model dbt_malder.fct_positions
+14:53:44.270653 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_portfolio_valuations [success]
+14:53:44.270667 [debug]: Started analyzing model dbt_malder.stg_portfolio_valuations
+14:53:44.270680 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_portfolio_positions [success]
+14:53:44.270693 [debug]: Started analyzing model dbt_malder.stg_portfolio_positions
+14:53:44.270709 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_portfolio_daily [success]
+14:53:44.270716 [debug]: Started analyzing model dbt_malder.fct_portfolio_daily
+14:53:44.270732 [debug]: Finished rendering [  0.00s] model dbt_malder.int_portfolio_daily_returns [success]
+14:53:44.270743 [debug]: Started analyzing model dbt_malder.int_portfolio_daily_returns
+14:53:44.270852 [debug]: Compiled SQL for node model.investment_analytics.stg_management_fees at target/.lsp/compiled/investment_analytics/models/staging/stg_management_fees.sql
+14:53:44.270894 [debug]: Compiled SQL for node model.investment_analytics.fct_management_fees at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_management_fees.sql
+14:53:44.270927 [debug]: Compiled SQL for node model.investment_analytics.fct_cash_flows at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_cash_flows.sql
+14:53:44.270941 [debug]: Compiled SQL for node model.investment_analytics.int_portfolio_context at target/.lsp/compiled/investment_analytics/models/intermediate/int_portfolio_context.sql
+14:53:44.270974 [debug]: Compiled SQL for node model.investment_analytics.int_cash_flows_classified at target/.lsp/compiled/investment_analytics/models/intermediate/int_cash_flows_classified.sql
+14:53:44.271086 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_management_fees [success]
+14:53:44.271122 [debug]: Started analyzing model dbt_malder.stg_management_fees
+14:53:44.271193 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_management_fees [success]
+14:53:44.271198 [debug]: Compiled SQL for node model.investment_analytics.stg_cash_flows at target/.lsp/compiled/investment_analytics/models/staging/stg_cash_flows.sql
+14:53:44.271232 [debug]: Started analyzing model dbt_malder.fct_management_fees
+14:53:44.271368 [debug]: Compiled SQL for node model.investment_analytics.fct_benchmark_daily at target/.lsp/compiled/investment_analytics/models/marts/facts/fct_benchmark_daily.sql
+14:53:44.271378 [debug]: Compiled SQL for node model.investment_analytics.stg_benchmark_returns at target/.lsp/compiled/investment_analytics/models/staging/stg_benchmark_returns.sql
+14:53:44.271440 [debug]: Compiled SQL for node model.investment_analytics.dim_securities at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_securities.sql
+14:53:44.271458 [debug]: Compiled SQL for node model.investment_analytics.dim_portfolios at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_portfolios.sql
+14:53:44.271509 [debug]: Compiled SQL for node model.investment_analytics.stg_securities at target/.lsp/compiled/investment_analytics/models/staging/stg_securities.sql
+14:53:44.271592 [debug]: Finished rendering [  0.00s] model dbt_malder.int_portfolio_context [success]
+14:53:44.271647 [debug]: Started analyzing model dbt_malder.int_portfolio_context
+14:53:44.271691 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_cash_flows [success]
+14:53:44.271707 [debug]: Started analyzing model dbt_malder.fct_cash_flows
+14:53:44.271751 [debug]: Finished rendering [  0.00s] model dbt_malder.int_cash_flows_classified [success]
+14:53:44.271764 [debug]: Started analyzing model dbt_malder.int_cash_flows_classified
+14:53:44.271800 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_cash_flows [success]
+14:53:44.271811 [debug]: Started analyzing model dbt_malder.stg_cash_flows
+14:53:44.271824 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_benchmark_returns [success]
+14:53:44.271833 [debug]: Started analyzing model dbt_malder.stg_benchmark_returns
+14:53:44.271850 [debug]: Finished rendering [  0.00s] model dbt_malder.fct_benchmark_daily [success]
+14:53:44.271861 [debug]: Started analyzing model dbt_malder.fct_benchmark_daily
+14:53:44.271861 [debug]: Compiled SQL for node model.investment_analytics.stg_clients at target/.lsp/compiled/investment_analytics/models/staging/stg_clients.sql
+14:53:44.271876 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_securities [success]
+14:53:44.271872 [debug]: Compiled SQL for node model.investment_analytics.dim_clients at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_clients.sql
+14:53:44.271885 [debug]: Started analyzing model dbt_malder.dim_securities
+14:53:44.271902 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_portfolios [success]
+14:53:44.271911 [debug]: Started analyzing model dbt_malder.dim_portfolios
+14:53:44.271912 [debug]: Compiled SQL for node model.investment_analytics.dim_benchmarks at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_benchmarks.sql
+14:53:44.271921 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_securities [success]
+14:53:44.271931 [debug]: Started analyzing model dbt_malder.stg_securities
+14:53:44.271920 [debug]: Compiled SQL for node model.investment_analytics.stg_portfolios at target/.lsp/compiled/investment_analytics/models/staging/stg_portfolios.sql
+14:53:44.271947 [debug]: Compiled SQL for node model.investment_analytics.stg_benchmarks at target/.lsp/compiled/investment_analytics/models/staging/stg_benchmarks.sql
+14:53:44.272060 [debug]: Compiled SQL for node model.investment_analytics.dim_advisors at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_advisors.sql
+14:53:44.272331 [debug]: Compiled SQL for node model.investment_analytics.stg_advisors at target/.lsp/compiled/investment_analytics/models/staging/stg_advisors.sql
+14:53:44.272356 [debug]: Compiled SQL for node model.investment_analytics.dim_accounts at target/.lsp/compiled/investment_analytics/models/marts/dimensions/dim_accounts.sql
+14:53:44.272442 [debug]: Compiled SQL for node model.investment_analytics.stg_accounts at target/.lsp/compiled/investment_analytics/models/staging/stg_accounts.sql
+14:53:44.272565 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_clients [success]
+14:53:44.272650 [debug]: Started analyzing model dbt_malder.dim_clients
+14:53:44.272706 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_clients [success]
+14:53:44.272732 [debug]: Started analyzing model dbt_malder.stg_clients
+14:53:44.272822 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_benchmarks [success]
+14:53:44.272856 [debug]: Started analyzing model dbt_malder.dim_benchmarks
+14:53:44.272899 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_benchmarks [success]
+14:53:44.272926 [debug]: Started analyzing model dbt_malder.stg_benchmarks
+14:53:44.272959 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_portfolios [success]
+14:53:44.272979 [debug]: Started analyzing model dbt_malder.stg_portfolios
+14:53:44.273013 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_advisors [success]
+14:53:44.273030 [debug]: Started analyzing model dbt_malder.dim_advisors
+14:53:44.273059 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_advisors [success]
+14:53:44.273075 [debug]: Started analyzing model dbt_malder.stg_advisors
+14:53:44.273105 [debug]: Finished rendering [  0.00s] model dbt_malder.dim_accounts [success]
+14:53:44.273145 [debug]: Started analyzing model dbt_malder.dim_accounts
+14:53:44.273188 [debug]: Finished rendering [  0.00s] model dbt_malder.stg_accounts [success]
+14:53:44.273210 [info ]: Finished rendering [  0.00s] (45 nodes, 0 skipped, 0 errors)
+14:53:44.273228 [debug]: Started analyzing model dbt_malder.stg_accounts
+14:53:44.274818 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_portfolios [success]
+14:53:44.274846 [info ]:  Succeeded model dbt_malder.dim_portfolios (table) [31 of 45 in 0.00s]
+14:53:44.274875 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_accounts [success]
+14:53:44.274890 [info ]:  Succeeded model dbt_malder.dim_accounts (table) [43 of 45 in 0.00s]
+14:53:44.274912 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_advisors [success]
+14:53:44.274925 [info ]:  Succeeded model dbt_malder.dim_advisors (table) [40 of 45 in 0.00s]
+14:53:44.274950 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_benchmarks [success]
+14:53:44.274963 [info ]:  Succeeded model dbt_malder.dim_benchmarks (table) [37 of 45 in 0.01s]
+14:53:44.274988 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_securities [success]
+14:53:44.275041 [info ]:  Succeeded model dbt_malder.dim_securities (table) [28 of 45 in 0.01s]
+14:53:44.275120 [debug]: Finished analyzing [  0.00s] model dbt_malder.dim_clients [success]
+14:53:44.275140 [info ]:  Succeeded model dbt_malder.dim_clients (table) [34 of 45 in 0.01s]
+14:53:44.275185 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_portfolio_positions [success]
+14:53:44.275212 [info ]:  Succeeded model dbt_malder.stg_portfolio_positions (view) [11 of 45 in 0.01s]
+14:53:44.275300 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_cash_flows [success]
+14:53:44.275314 [info ]:  Succeeded model dbt_malder.stg_cash_flows (view) [23 of 45 in 0.01s]
+14:53:44.275326 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_management_fees [success]
+14:53:44.275335 [info ]:  Succeeded model dbt_malder.stg_management_fees (view) [18 of 45 in 0.01s]
+14:53:44.275346 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_securities [success]
+14:53:44.275359 [info ]:  Succeeded model dbt_malder.stg_securities (view) [29 of 45 in 0.01s]
+14:53:44.275374 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_portfolios [success]
+14:53:44.275383 [info ]:  Succeeded model dbt_malder.stg_portfolios (view) [32 of 45 in 0.01s]
+14:53:44.275398 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_clients [success]
+14:53:44.275403 [info ]:  Succeeded model dbt_malder.stg_clients (view) [35 of 45 in 0.01s]
+14:53:44.275420 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_benchmarks [success]
+14:53:44.275432 [info ]:  Succeeded model dbt_malder.stg_benchmarks (view) [38 of 45 in 0.01s]
+14:53:44.275448 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_security_prices [success]
+14:53:44.275459 [info ]:  Succeeded model dbt_malder.stg_security_prices (view) [9 of 45 in 0.01s]
+14:53:44.275491 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_advisors [success]
+14:53:44.275501 [info ]:  Succeeded model dbt_malder.stg_advisors (view) [41 of 45 in 0.01s]
+14:53:44.275513 [debug]: Finished analyzing [  0.01s] model dbt_malder.stg_trades [success]
+14:53:44.275523 [info ]:  Succeeded model dbt_malder.stg_trades (view) [4 of 45 in 0.01s]
+14:53:44.275534 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_portfolio_valuations [success]
+14:53:44.275539 [info ]:  Succeeded model dbt_malder.stg_portfolio_valuations (view) [15 of 45 in 0.01s]
+14:53:44.275553 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_accounts [success]
+14:53:44.275558 [info ]:  Succeeded model dbt_malder.stg_accounts (view) [44 of 45 in 0.01s]
+14:53:44.275572 [debug]: Finished analyzing [  0.00s] model dbt_malder.stg_benchmark_returns [success]
+14:53:44.275584 [info ]:  Succeeded model dbt_malder.stg_benchmark_returns (view) [26 of 45 in 0.01s]
+14:53:44.277974 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_management_fees [success]
+14:53:44.278001 [info ]:  Succeeded model dbt_malder.fct_management_fees (table) [17 of 45 in 0.01s]
+14:53:44.278029 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_cash_flows [success]
+14:53:44.278048 [info ]:  Succeeded model dbt_malder.fct_cash_flows (table) [20 of 45 in 0.01s]
+14:53:44.278075 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_trades [success]
+14:53:44.278090 [info ]:  Succeeded model dbt_malder.fct_trades (table) [2 of 45 in 0.01s]
+14:53:44.278109 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_trades_enriched [success]
+14:53:44.278124 [info ]:  Succeeded model dbt_malder.int_trades_enriched (table) [3 of 45 in 0.01s]
+14:53:44.278442 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_portfolio_context [success]
+14:53:44.278469 [info ]:  Succeeded model dbt_malder.int_portfolio_context (table) [21 of 45 in 0.01s]
+14:53:44.279038 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_cash_flows_classified [success]
+14:53:44.279072 [info ]:  Succeeded model dbt_malder.int_cash_flows_classified (table) [22 of 45 in 0.01s]
+14:53:44.280054 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_security_prices [success]
+14:53:44.280079 [info ]:  Succeeded model dbt_malder.fct_security_prices (table) [6 of 45 in 0.01s]
+14:53:44.280108 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_benchmark_daily [success]
+14:53:44.280120 [info ]:  Succeeded model dbt_malder.fct_benchmark_daily (table) [25 of 45 in 0.01s]
+14:53:44.280384 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_positions_valued [success]
+14:53:44.280410 [info ]:  Succeeded model dbt_malder.int_positions_valued (table) [8 of 45 in 0.01s]
+14:53:44.280650 [debug]: Finished analyzing [  0.01s] model dbt_malder.int_portfolio_daily_returns [success]
+14:53:44.280678 [info ]:  Succeeded model dbt_malder.int_portfolio_daily_returns (table) [14 of 45 in 0.01s]
+14:53:44.280704 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_positions [success]
+14:53:44.280715 [info ]:  Succeeded model dbt_malder.fct_positions (table) [7 of 45 in 0.01s]
+14:53:44.280729 [debug]: Finished analyzing [  0.01s] model dbt_malder.fct_portfolio_daily [success]
+14:53:44.280740 [info ]:  Succeeded model dbt_malder.fct_portfolio_daily (table) [13 of 45 in 0.01s]
+14:53:44.281149 [debug]: Finished analyzing [  0.01s] model dbt_malder.metricflow_time_spine [success]
+14:53:44.281172 [info ]: Finished analyzing [  0.01s] (32 nodes, 0 skipped, 0 errors)
+14:53:44.281190 [info ]:  Succeeded model dbt_malder.metricflow_time_spine (table) [1 of 45 in 0.01s]
+14:53:44.287301 [info ]: Started scheduling
+14:53:44.287390 [info ]: Finished scheduling [  0.00s]
+14:53:44.287533 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'default' [439ms]
+Processed: 32 models | 13 seeds
+Summary: 45 total | 45 success
+14:53:44.287651 [info ]: Cached model count updated: 32 models (accurate)

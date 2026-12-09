@@ -1,0 +1,1 @@
+{{ test_unique(column_name="positions_id", model=get_where_subquery(ref('fct_positions'))) }}

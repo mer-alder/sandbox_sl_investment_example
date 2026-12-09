@@ -1,0 +1,1 @@
+{{ test_relationships(column_name="client_id", field="client_id", model=get_where_subquery(ref('fct_management_fees')), to=ref('dim_clients')) }}

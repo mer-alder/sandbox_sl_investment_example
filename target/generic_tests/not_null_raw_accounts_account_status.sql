@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="account_status", model=get_where_subquery(ref('raw_accounts'))) }}

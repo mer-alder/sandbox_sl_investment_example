@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="valuation_date", model=get_where_subquery(ref('raw_portfolio_valuations'))) }}
