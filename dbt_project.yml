@@ -1,0 +1,41 @@
+name: 'investment_analytics'
+version: '1.0.0'
+config-version: 2
+
+profile: 'investment_analytics'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  investment_analytics:
+    staging:
+      +materialized: view
+      +tags: ["staging"]
+
+    intermediate:
+      +materialized: table
+      +tags: ["intermediate"]
+
+    marts:
+      +materialized: table
+      +tags: ["marts"]
+
+      dimensions:
+        +tags: ["dimension"]
+
+      facts:
+        +tags: ["fact"]
+
+seeds:
+  investment_analytics:
+    +quote_columns: false
+    +tags: ["seed"]
