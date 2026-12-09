@@ -1,1 +1,0 @@
-{{ test_not_null(column_name="cost_basis", model=get_where_subquery(ref('raw_portfolio_positions'))) }}

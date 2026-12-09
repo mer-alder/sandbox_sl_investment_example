@@ -1,1 +1,0 @@
-{{ test_not_null(column_name="asset_class", model=get_where_subquery(ref('raw_securities'))) }}

@@ -1,1 +1,0 @@
-{{ test_relationships(column_name="security_id", field="security_id", model=get_where_subquery(ref('raw_security_prices')), to=ref('raw_securities')) }}

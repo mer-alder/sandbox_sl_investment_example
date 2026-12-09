@@ -1,1 +1,0 @@
-{{ test_unique(column_name="portfolio_daily_id", model=get_where_subquery(ref('fct_portfolio_daily'))) }}

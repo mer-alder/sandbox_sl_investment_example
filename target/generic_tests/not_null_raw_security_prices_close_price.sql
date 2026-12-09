@@ -1,1 +1,0 @@
-{{ test_not_null(column_name="close_price", model=get_where_subquery(ref('raw_security_prices'))) }}

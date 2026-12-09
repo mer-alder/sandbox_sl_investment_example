@@ -1,1 +1,0 @@
-{{ test_not_null(column_name="account_type", model=get_where_subquery(ref('raw_accounts'))) }}

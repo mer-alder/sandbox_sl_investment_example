@@ -1,1 +1,0 @@
-{{ test_relationships(column_name="advisor_id", field="advisor_id", model=get_where_subquery(ref('fct_cash_flows')), to=ref('dim_advisors')) }}

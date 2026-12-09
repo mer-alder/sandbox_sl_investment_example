@@ -1,1 +1,0 @@
-{{ test_relationships(column_name="security_id", field="security_id", model=get_where_subquery(ref('fct_trades')), to=ref('dim_securities')) }}

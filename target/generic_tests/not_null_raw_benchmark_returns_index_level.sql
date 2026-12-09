@@ -1,1 +1,0 @@
-{{ test_not_null(column_name="index_level", model=get_where_subquery(ref('raw_benchmark_returns'))) }}

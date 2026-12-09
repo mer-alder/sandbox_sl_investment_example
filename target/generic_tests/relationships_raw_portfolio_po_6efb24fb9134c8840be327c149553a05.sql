@@ -1,1 +1,0 @@
-{{ test_relationships(column_name="portfolio_id", field="portfolio_id", model=get_where_subquery(ref('raw_portfolio_positions')), to=ref('raw_portfolios')) }}

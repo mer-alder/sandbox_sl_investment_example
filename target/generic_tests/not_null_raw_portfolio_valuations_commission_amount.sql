@@ -1,1 +1,0 @@
-{{ test_not_null(column_name="commission_amount", model=get_where_subquery(ref('raw_portfolio_valuations'))) }}

@@ -1,1 +1,0 @@
-{{ test_unique(column_name="fee_id", model=get_where_subquery(ref('fct_management_fees'))) }}

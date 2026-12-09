@@ -1,1 +1,0 @@
-{{ test_not_null(column_name="cash_flow_id", model=get_where_subquery(ref('raw_cash_flows'))) }}

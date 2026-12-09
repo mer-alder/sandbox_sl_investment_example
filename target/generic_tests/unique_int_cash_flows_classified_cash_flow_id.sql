@@ -1,1 +1,0 @@
-{{ test_unique(column_name="cash_flow_id", model=get_where_subquery(ref('int_cash_flows_classified'))) }}
