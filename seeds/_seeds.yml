@@ -1,0 +1,495 @@
+version: 2
+seeds:
+- name: raw_accounts
+  description: 'Synthetic accounts; grain: account_id'
+  config:
+    column_types:
+      account_id: number(38,0)
+      client_id: number(38,0)
+      account_type: varchar(100)
+      tax_status: varchar(100)
+      account_status: varchar(100)
+      opened_date: date
+  columns:
+  - name: account_id
+    description: Account id.
+    data_tests:
+    - not_null
+    - unique
+  - name: client_id
+    description: Client id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_clients')
+        field: client_id
+  - name: account_type
+    description: Account type.
+    data_tests:
+    - not_null
+  - name: tax_status
+    description: Tax status.
+    data_tests:
+    - not_null
+  - name: account_status
+    description: Account status.
+    data_tests:
+    - not_null
+  - name: opened_date
+    description: Opened date.
+    data_tests:
+    - not_null
+- name: raw_advisors
+  description: 'Synthetic advisors; grain: advisor_id'
+  config:
+    column_types:
+      advisor_id: number(38,0)
+      advisor_name: varchar(100)
+      region: varchar(100)
+      team: varchar(100)
+  columns:
+  - name: advisor_id
+    description: Advisor id.
+    data_tests:
+    - not_null
+    - unique
+  - name: advisor_name
+    description: Advisor name.
+    data_tests:
+    - not_null
+  - name: region
+    description: Region.
+    data_tests:
+    - not_null
+  - name: team
+    description: Team.
+    data_tests:
+    - not_null
+- name: raw_benchmark_returns
+  description: 'Synthetic benchmark returns; grain: benchmark_id, return_date'
+  config:
+    column_types:
+      benchmark_id: number(38,0)
+      return_date: date
+      daily_return: number(24,8)
+      index_level: number(24,8)
+  columns:
+  - name: benchmark_id
+    description: Benchmark id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_benchmarks')
+        field: benchmark_id
+  - name: return_date
+    description: Return date.
+    data_tests:
+    - not_null
+  - name: daily_return
+    description: Daily return.
+    data_tests:
+    - not_null
+  - name: index_level
+    description: Index level.
+    data_tests:
+    - not_null
+- name: raw_benchmarks
+  description: 'Synthetic benchmarks; grain: benchmark_id'
+  config:
+    column_types:
+      benchmark_id: number(38,0)
+      benchmark_name: varchar(100)
+      benchmark_category: varchar(100)
+  columns:
+  - name: benchmark_id
+    description: Benchmark id.
+    data_tests:
+    - not_null
+    - unique
+  - name: benchmark_name
+    description: Benchmark name.
+    data_tests:
+    - not_null
+  - name: benchmark_category
+    description: Benchmark category.
+    data_tests:
+    - not_null
+- name: raw_cash_flows
+  description: 'Synthetic cash flows; grain: cash_flow_id'
+  config:
+    column_types:
+      cash_flow_id: number(38,0)
+      portfolio_id: number(38,0)
+      flow_date: date
+      flow_type: varchar(100)
+      amount: number(24,2)
+  columns:
+  - name: cash_flow_id
+    description: Cash flow id.
+    data_tests:
+    - not_null
+    - unique
+  - name: portfolio_id
+    description: Portfolio id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_portfolios')
+        field: portfolio_id
+  - name: flow_date
+    description: Flow date.
+    data_tests:
+    - not_null
+  - name: flow_type
+    description: Flow type.
+    data_tests:
+    - not_null
+  - name: amount
+    description: Amount.
+    data_tests:
+    - not_null
+- name: raw_clients
+  description: 'Synthetic clients; grain: client_id'
+  config:
+    column_types:
+      client_id: number(38,0)
+      advisor_id: number(38,0)
+      client_name: varchar(100)
+      client_type: varchar(100)
+      region: varchar(100)
+      wealth_segment: varchar(100)
+      risk_tolerance: varchar(100)
+      client_status: varchar(100)
+  columns:
+  - name: client_id
+    description: Client id.
+    data_tests:
+    - not_null
+    - unique
+  - name: advisor_id
+    description: Advisor id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_advisors')
+        field: advisor_id
+  - name: client_name
+    description: Client name.
+    data_tests:
+    - not_null
+  - name: client_type
+    description: Client type.
+    data_tests:
+    - not_null
+  - name: region
+    description: Region.
+    data_tests:
+    - not_null
+  - name: wealth_segment
+    description: Wealth segment.
+    data_tests:
+    - not_null
+  - name: risk_tolerance
+    description: Risk tolerance.
+    data_tests:
+    - not_null
+  - name: client_status
+    description: Client status.
+    data_tests:
+    - not_null
+- name: raw_management_fees
+  description: 'Synthetic management fees; grain: fee_id'
+  config:
+    column_types:
+      fee_id: number(38,0)
+      portfolio_id: number(38,0)
+      fee_date: date
+      fee_amount: number(24,2)
+  columns:
+  - name: fee_id
+    description: Fee id.
+    data_tests:
+    - not_null
+    - unique
+  - name: portfolio_id
+    description: Portfolio id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_portfolios')
+        field: portfolio_id
+  - name: fee_date
+    description: Fee date.
+    data_tests:
+    - not_null
+  - name: fee_amount
+    description: Fee amount.
+    data_tests:
+    - not_null
+- name: raw_portfolio_positions
+  description: 'Synthetic portfolio positions; grain: portfolio_id, security_id, valuation_date'
+  config:
+    column_types:
+      portfolio_id: number(38,0)
+      security_id: number(38,0)
+      valuation_date: date
+      quantity: number(38,0)
+      cost_basis: number(24,2)
+  columns:
+  - name: portfolio_id
+    description: Portfolio id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_portfolios')
+        field: portfolio_id
+  - name: security_id
+    description: Security id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_securities')
+        field: security_id
+  - name: valuation_date
+    description: Valuation date.
+    data_tests:
+    - not_null
+  - name: quantity
+    description: Quantity.
+    data_tests:
+    - not_null
+  - name: cost_basis
+    description: Cost basis.
+    data_tests:
+    - not_null
+- name: raw_portfolio_valuations
+  description: 'Synthetic portfolio valuations; grain: portfolio_id, valuation_date'
+  config:
+    column_types:
+      portfolio_id: number(38,0)
+      valuation_date: date
+      cash_balance: number(24,2)
+      securities_market_value: number(24,2)
+      total_market_value: number(24,2)
+      net_external_flow: number(24,2)
+      commission_amount: number(24,2)
+      management_fee: number(24,2)
+      prior_market_value: number(24,2)
+  columns:
+  - name: portfolio_id
+    description: Portfolio id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_portfolios')
+        field: portfolio_id
+  - name: valuation_date
+    description: Valuation date.
+    data_tests:
+    - not_null
+  - name: cash_balance
+    description: Cash balance.
+    data_tests:
+    - not_null
+  - name: securities_market_value
+    description: Securities market value.
+    data_tests:
+    - not_null
+  - name: total_market_value
+    description: Total market value.
+    data_tests:
+    - not_null
+  - name: net_external_flow
+    description: Net external flow.
+    data_tests:
+    - not_null
+  - name: commission_amount
+    description: Commission amount.
+    data_tests:
+    - not_null
+  - name: management_fee
+    description: Management fee.
+    data_tests:
+    - not_null
+  - name: prior_market_value
+    description: Prior market value.
+    data_tests:
+    - not_null
+- name: raw_portfolios
+  description: 'Synthetic portfolios; grain: portfolio_id'
+  config:
+    column_types:
+      portfolio_id: number(38,0)
+      account_id: number(38,0)
+      benchmark_id: number(38,0)
+      portfolio_name: varchar(100)
+      investment_strategy: varchar(100)
+      inception_date: date
+      annual_fee_rate: number(24,8)
+      currency: varchar(100)
+  columns:
+  - name: portfolio_id
+    description: Portfolio id.
+    data_tests:
+    - not_null
+    - unique
+  - name: account_id
+    description: Account id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_accounts')
+        field: account_id
+  - name: benchmark_id
+    description: Benchmark id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_benchmarks')
+        field: benchmark_id
+  - name: portfolio_name
+    description: Portfolio name.
+    data_tests:
+    - not_null
+  - name: investment_strategy
+    description: Investment strategy.
+    data_tests:
+    - not_null
+  - name: inception_date
+    description: Inception date.
+    data_tests:
+    - not_null
+  - name: annual_fee_rate
+    description: Annual fee rate.
+    data_tests:
+    - not_null
+  - name: currency
+    description: Currency.
+    data_tests:
+    - not_null
+- name: raw_securities
+  description: 'Synthetic securities; grain: security_id'
+  config:
+    column_types:
+      security_id: number(38,0)
+      ticker: varchar(100)
+      security_name: varchar(100)
+      asset_class: varchar(100)
+      sector: varchar(100)
+      geography: varchar(100)
+      currency: varchar(100)
+  columns:
+  - name: security_id
+    description: Security id.
+    data_tests:
+    - not_null
+    - unique
+  - name: ticker
+    description: Ticker.
+    data_tests:
+    - not_null
+  - name: security_name
+    description: Security name.
+    data_tests:
+    - not_null
+  - name: asset_class
+    description: Asset class.
+    data_tests:
+    - not_null
+  - name: sector
+    description: Sector.
+    data_tests:
+    - not_null
+  - name: geography
+    description: Geography.
+    data_tests:
+    - not_null
+  - name: currency
+    description: Currency.
+    data_tests:
+    - not_null
+- name: raw_security_prices
+  description: 'Synthetic security prices; grain: security_id, price_date'
+  config:
+    column_types:
+      security_id: number(38,0)
+      price_date: date
+      close_price: number(24,2)
+      currency: varchar(100)
+  columns:
+  - name: security_id
+    description: Security id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_securities')
+        field: security_id
+  - name: price_date
+    description: Price date.
+    data_tests:
+    - not_null
+  - name: close_price
+    description: Close price.
+    data_tests:
+    - not_null
+  - name: currency
+    description: Currency.
+    data_tests:
+    - not_null
+- name: raw_trades
+  description: 'Synthetic trades; grain: trade_id'
+  config:
+    column_types:
+      trade_id: number(38,0)
+      portfolio_id: number(38,0)
+      security_id: number(38,0)
+      trade_date: date
+      trade_type: varchar(100)
+      quantity: number(38,0)
+      trade_price: number(24,2)
+      trade_amount: number(24,2)
+      commission_amount: number(24,2)
+  columns:
+  - name: trade_id
+    description: Trade id.
+    data_tests:
+    - not_null
+    - unique
+  - name: portfolio_id
+    description: Portfolio id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_portfolios')
+        field: portfolio_id
+  - name: security_id
+    description: Security id.
+    data_tests:
+    - not_null
+    - relationships:
+        to: ref('raw_securities')
+        field: security_id
+  - name: trade_date
+    description: Trade date.
+    data_tests:
+    - not_null
+  - name: trade_type
+    description: Trade type.
+    data_tests:
+    - not_null
+  - name: quantity
+    description: Quantity.
+    data_tests:
+    - not_null
+  - name: trade_price
+    description: Trade price.
+    data_tests:
+    - not_null
+  - name: trade_amount
+    description: Trade amount.
+    data_tests:
+    - not_null
+  - name: commission_amount
+    description: Commission amount.
+    data_tests:
+    - not_null

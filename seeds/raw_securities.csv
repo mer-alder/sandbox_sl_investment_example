@@ -1,0 +1,101 @@
+security_id,ticker,security_name,asset_class,sector,geography,currency
+1,SYN001,Synthetic Security 001,Equity,Consumer,International,USD
+2,SYN002,Synthetic Security 002,Fixed Income,Diversified,International,USD
+3,SYN003,Synthetic Security 003,ETF,Diversified,US,USD
+4,SYN004,Synthetic Security 004,Mutual Fund,Diversified,US,USD
+5,SYN005,Synthetic Security 005,Equity,Technology,US,USD
+6,SYN006,Synthetic Security 006,Fixed Income,Diversified,International,USD
+7,SYN007,Synthetic Security 007,ETF,Diversified,US,USD
+8,SYN008,Synthetic Security 008,Mutual Fund,Diversified,US,USD
+9,SYN009,Synthetic Security 009,Equity,Industrials,International,USD
+10,SYN010,Synthetic Security 010,Fixed Income,Diversified,International,USD
+11,SYN011,Synthetic Security 011,ETF,Diversified,US,USD
+12,SYN012,Synthetic Security 012,Mutual Fund,Diversified,US,USD
+13,SYN013,Synthetic Security 013,Equity,Healthcare,US,USD
+14,SYN014,Synthetic Security 014,Fixed Income,Diversified,US,USD
+15,SYN015,Synthetic Security 015,ETF,Diversified,US,USD
+16,SYN016,Synthetic Security 016,Mutual Fund,Diversified,US,USD
+17,SYN017,Synthetic Security 017,Equity,Industrials,International,USD
+18,SYN018,Synthetic Security 018,Fixed Income,Diversified,International,USD
+19,SYN019,Synthetic Security 019,ETF,Diversified,US,USD
+20,SYN020,Synthetic Security 020,Mutual Fund,Diversified,US,USD
+21,SYN021,Synthetic Security 021,Equity,Financials,International,USD
+22,SYN022,Synthetic Security 022,Fixed Income,Diversified,International,USD
+23,SYN023,Synthetic Security 023,ETF,Diversified,US,USD
+24,SYN024,Synthetic Security 024,Mutual Fund,Diversified,International,USD
+25,SYN025,Synthetic Security 025,Equity,Technology,International,USD
+26,SYN026,Synthetic Security 026,Fixed Income,Diversified,International,USD
+27,SYN027,Synthetic Security 027,ETF,Diversified,US,USD
+28,SYN028,Synthetic Security 028,Mutual Fund,Diversified,International,USD
+29,SYN029,Synthetic Security 029,Equity,Consumer,US,USD
+30,SYN030,Synthetic Security 030,Fixed Income,Diversified,International,USD
+31,SYN031,Synthetic Security 031,ETF,Diversified,International,USD
+32,SYN032,Synthetic Security 032,Mutual Fund,Diversified,US,USD
+33,SYN033,Synthetic Security 033,Equity,Healthcare,International,USD
+34,SYN034,Synthetic Security 034,Fixed Income,Diversified,US,USD
+35,SYN035,Synthetic Security 035,ETF,Diversified,International,USD
+36,SYN036,Synthetic Security 036,Mutual Fund,Diversified,International,USD
+37,SYN037,Synthetic Security 037,Equity,Financials,US,USD
+38,SYN038,Synthetic Security 038,Fixed Income,Diversified,International,USD
+39,SYN039,Synthetic Security 039,ETF,Diversified,US,USD
+40,SYN040,Synthetic Security 040,Mutual Fund,Diversified,International,USD
+41,SYN041,Synthetic Security 041,Equity,Industrials,International,USD
+42,SYN042,Synthetic Security 042,Fixed Income,Diversified,International,USD
+43,SYN043,Synthetic Security 043,ETF,Diversified,US,USD
+44,SYN044,Synthetic Security 044,Mutual Fund,Diversified,US,USD
+45,SYN045,Synthetic Security 045,Equity,Industrials,International,USD
+46,SYN046,Synthetic Security 046,Fixed Income,Diversified,International,USD
+47,SYN047,Synthetic Security 047,ETF,Diversified,US,USD
+48,SYN048,Synthetic Security 048,Mutual Fund,Diversified,US,USD
+49,SYN049,Synthetic Security 049,Equity,Consumer,International,USD
+50,SYN050,Synthetic Security 050,Fixed Income,Diversified,US,USD
+51,SYN051,Synthetic Security 051,ETF,Diversified,US,USD
+52,SYN052,Synthetic Security 052,Mutual Fund,Diversified,US,USD
+53,SYN053,Synthetic Security 053,Equity,Consumer,International,USD
+54,SYN054,Synthetic Security 054,Fixed Income,Diversified,US,USD
+55,SYN055,Synthetic Security 055,ETF,Diversified,International,USD
+56,SYN056,Synthetic Security 056,Mutual Fund,Diversified,International,USD
+57,SYN057,Synthetic Security 057,Equity,Industrials,US,USD
+58,SYN058,Synthetic Security 058,Fixed Income,Diversified,International,USD
+59,SYN059,Synthetic Security 059,ETF,Diversified,International,USD
+60,SYN060,Synthetic Security 060,Mutual Fund,Diversified,International,USD
+61,SYN061,Synthetic Security 061,Equity,Industrials,International,USD
+62,SYN062,Synthetic Security 062,Fixed Income,Diversified,US,USD
+63,SYN063,Synthetic Security 063,ETF,Diversified,US,USD
+64,SYN064,Synthetic Security 064,Mutual Fund,Diversified,US,USD
+65,SYN065,Synthetic Security 065,Equity,Technology,US,USD
+66,SYN066,Synthetic Security 066,Fixed Income,Diversified,International,USD
+67,SYN067,Synthetic Security 067,ETF,Diversified,International,USD
+68,SYN068,Synthetic Security 068,Mutual Fund,Diversified,US,USD
+69,SYN069,Synthetic Security 069,Equity,Energy,International,USD
+70,SYN070,Synthetic Security 070,Fixed Income,Diversified,International,USD
+71,SYN071,Synthetic Security 071,ETF,Diversified,International,USD
+72,SYN072,Synthetic Security 072,Mutual Fund,Diversified,US,USD
+73,SYN073,Synthetic Security 073,Equity,Financials,US,USD
+74,SYN074,Synthetic Security 074,Fixed Income,Diversified,International,USD
+75,SYN075,Synthetic Security 075,ETF,Diversified,US,USD
+76,SYN076,Synthetic Security 076,Mutual Fund,Diversified,US,USD
+77,SYN077,Synthetic Security 077,Equity,Industrials,International,USD
+78,SYN078,Synthetic Security 078,Fixed Income,Diversified,US,USD
+79,SYN079,Synthetic Security 079,ETF,Diversified,International,USD
+80,SYN080,Synthetic Security 080,Mutual Fund,Diversified,US,USD
+81,SYN081,Synthetic Security 081,Equity,Energy,US,USD
+82,SYN082,Synthetic Security 082,Fixed Income,Diversified,International,USD
+83,SYN083,Synthetic Security 083,ETF,Diversified,US,USD
+84,SYN084,Synthetic Security 084,Mutual Fund,Diversified,US,USD
+85,SYN085,Synthetic Security 085,Equity,Technology,International,USD
+86,SYN086,Synthetic Security 086,Fixed Income,Diversified,US,USD
+87,SYN087,Synthetic Security 087,ETF,Diversified,US,USD
+88,SYN088,Synthetic Security 088,Mutual Fund,Diversified,US,USD
+89,SYN089,Synthetic Security 089,Equity,Technology,US,USD
+90,SYN090,Synthetic Security 090,Fixed Income,Diversified,International,USD
+91,SYN091,Synthetic Security 091,ETF,Diversified,International,USD
+92,SYN092,Synthetic Security 092,Mutual Fund,Diversified,International,USD
+93,SYN093,Synthetic Security 093,Equity,Healthcare,US,USD
+94,SYN094,Synthetic Security 094,Fixed Income,Diversified,International,USD
+95,SYN095,Synthetic Security 095,ETF,Diversified,US,USD
+96,SYN096,Synthetic Security 096,Mutual Fund,Diversified,International,USD
+97,SYN097,Synthetic Security 097,Equity,Technology,International,USD
+98,SYN098,Synthetic Security 098,Fixed Income,Diversified,International,USD
+99,SYN099,Synthetic Security 099,ETF,Diversified,International,USD
+100,SYN100,Synthetic Security 100,Mutual Fund,Diversified,International,USD

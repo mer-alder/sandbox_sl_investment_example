@@ -1,0 +1,401 @@
+account_id,client_id,account_type,tax_status,account_status,opened_date
+1,1,IRA,Tax Deferred,Active,2023-12-01
+2,2,Trust,Tax Deferred,Active,2023-12-01
+3,3,Trust,Taxable,Active,2023-12-01
+4,4,IRA,Taxable,Active,2023-12-01
+5,5,Institutional,Taxable,Active,2023-12-01
+6,6,IRA,Tax Exempt,Active,2023-12-01
+7,7,Brokerage,Taxable,Active,2023-12-01
+8,8,IRA,Tax Deferred,Active,2023-12-01
+9,9,Institutional,Tax Deferred,Active,2023-12-01
+10,10,Trust,Taxable,Active,2023-12-01
+11,11,Trust,Tax Deferred,Active,2023-12-01
+12,12,Trust,Tax Exempt,Active,2023-12-01
+13,13,Brokerage,Taxable,Active,2023-12-01
+14,14,IRA,Taxable,Active,2023-12-01
+15,15,Brokerage,Tax Exempt,Active,2023-12-01
+16,16,Brokerage,Tax Deferred,Active,2023-12-01
+17,17,Institutional,Tax Exempt,Active,2023-12-01
+18,18,Institutional,Tax Deferred,Active,2023-12-01
+19,19,Institutional,Tax Deferred,Active,2023-12-01
+20,20,Trust,Taxable,Active,2023-12-01
+21,21,Brokerage,Tax Deferred,Active,2023-12-01
+22,22,Institutional,Taxable,Active,2023-12-01
+23,23,Trust,Tax Exempt,Active,2023-12-01
+24,24,Institutional,Tax Exempt,Active,2023-12-01
+25,25,Trust,Taxable,Active,2023-12-01
+26,26,IRA,Tax Deferred,Active,2023-12-01
+27,27,Brokerage,Taxable,Active,2023-12-01
+28,28,IRA,Tax Deferred,Active,2023-12-01
+29,29,IRA,Taxable,Active,2023-12-01
+30,30,Trust,Tax Deferred,Active,2023-12-01
+31,31,Trust,Taxable,Active,2023-12-01
+32,32,Brokerage,Tax Deferred,Active,2023-12-01
+33,33,Institutional,Taxable,Active,2023-12-01
+34,34,IRA,Tax Deferred,Active,2023-12-01
+35,35,IRA,Tax Exempt,Active,2023-12-01
+36,36,Trust,Taxable,Active,2023-12-01
+37,37,Institutional,Tax Exempt,Active,2023-12-01
+38,38,Brokerage,Tax Deferred,Active,2023-12-01
+39,39,Brokerage,Tax Deferred,Active,2023-12-01
+40,40,Brokerage,Tax Deferred,Active,2023-12-01
+41,41,Institutional,Tax Exempt,Active,2023-12-01
+42,42,Institutional,Tax Exempt,Active,2023-12-01
+43,43,Institutional,Tax Deferred,Active,2023-12-01
+44,44,Brokerage,Tax Deferred,Active,2023-12-01
+45,45,Brokerage,Tax Deferred,Active,2023-12-01
+46,46,IRA,Tax Exempt,Active,2023-12-01
+47,47,Institutional,Tax Exempt,Active,2023-12-01
+48,48,Trust,Taxable,Active,2023-12-01
+49,49,Institutional,Taxable,Active,2023-12-01
+50,50,IRA,Tax Deferred,Active,2023-12-01
+51,51,Institutional,Tax Exempt,Active,2023-12-01
+52,52,Brokerage,Tax Deferred,Active,2023-12-01
+53,53,Trust,Tax Exempt,Active,2023-12-01
+54,54,Trust,Taxable,Active,2023-12-01
+55,55,Trust,Taxable,Active,2023-12-01
+56,56,Brokerage,Tax Exempt,Active,2023-12-01
+57,57,Brokerage,Tax Exempt,Active,2023-12-01
+58,58,IRA,Tax Deferred,Active,2023-12-01
+59,59,Trust,Tax Exempt,Active,2023-12-01
+60,60,IRA,Taxable,Active,2023-12-01
+61,61,Brokerage,Taxable,Active,2023-12-01
+62,62,Trust,Taxable,Active,2023-12-01
+63,63,IRA,Tax Exempt,Active,2023-12-01
+64,64,IRA,Tax Exempt,Active,2023-12-01
+65,65,Brokerage,Taxable,Active,2023-12-01
+66,66,Institutional,Tax Deferred,Active,2023-12-01
+67,67,Institutional,Tax Exempt,Active,2023-12-01
+68,68,Trust,Tax Exempt,Active,2023-12-01
+69,69,Trust,Taxable,Active,2023-12-01
+70,70,Institutional,Taxable,Active,2023-12-01
+71,71,Institutional,Tax Deferred,Active,2023-12-01
+72,72,Trust,Tax Deferred,Active,2023-12-01
+73,73,Brokerage,Tax Deferred,Active,2023-12-01
+74,74,Brokerage,Tax Deferred,Active,2023-12-01
+75,75,Institutional,Tax Deferred,Active,2023-12-01
+76,76,Brokerage,Taxable,Active,2023-12-01
+77,77,Trust,Tax Deferred,Active,2023-12-01
+78,78,Brokerage,Tax Exempt,Active,2023-12-01
+79,79,Brokerage,Tax Exempt,Active,2023-12-01
+80,80,Institutional,Tax Deferred,Active,2023-12-01
+81,81,Brokerage,Tax Deferred,Active,2023-12-01
+82,82,IRA,Tax Deferred,Active,2023-12-01
+83,83,Institutional,Tax Exempt,Active,2023-12-01
+84,84,IRA,Taxable,Active,2023-12-01
+85,85,Institutional,Taxable,Active,2023-12-01
+86,86,Trust,Tax Exempt,Active,2023-12-01
+87,87,Brokerage,Tax Exempt,Active,2023-12-01
+88,88,IRA,Taxable,Active,2023-12-01
+89,89,IRA,Tax Exempt,Active,2023-12-01
+90,90,Institutional,Tax Deferred,Active,2023-12-01
+91,91,IRA,Tax Deferred,Active,2023-12-01
+92,92,Trust,Tax Deferred,Active,2023-12-01
+93,93,Institutional,Tax Deferred,Active,2023-12-01
+94,94,Trust,Tax Exempt,Active,2023-12-01
+95,95,Brokerage,Tax Exempt,Active,2023-12-01
+96,96,Trust,Taxable,Active,2023-12-01
+97,97,Trust,Taxable,Active,2023-12-01
+98,98,Institutional,Tax Deferred,Active,2023-12-01
+99,99,Trust,Tax Exempt,Active,2023-12-01
+100,100,IRA,Tax Deferred,Active,2023-12-01
+101,101,Brokerage,Tax Exempt,Active,2023-12-01
+102,102,IRA,Tax Deferred,Active,2023-12-01
+103,103,Trust,Tax Exempt,Active,2023-12-01
+104,104,Institutional,Taxable,Active,2023-12-01
+105,105,Brokerage,Tax Deferred,Active,2023-12-01
+106,106,Institutional,Tax Exempt,Active,2023-12-01
+107,107,Trust,Taxable,Active,2023-12-01
+108,108,Brokerage,Tax Exempt,Active,2023-12-01
+109,109,Institutional,Tax Exempt,Active,2023-12-01
+110,110,Trust,Taxable,Active,2023-12-01
+111,111,Trust,Tax Deferred,Active,2023-12-01
+112,112,IRA,Taxable,Active,2023-12-01
+113,113,Trust,Tax Deferred,Active,2023-12-01
+114,114,IRA,Taxable,Active,2023-12-01
+115,115,IRA,Taxable,Active,2023-12-01
+116,116,Brokerage,Tax Deferred,Active,2023-12-01
+117,117,Brokerage,Tax Exempt,Active,2023-12-01
+118,118,Brokerage,Tax Exempt,Active,2023-12-01
+119,119,Trust,Tax Exempt,Active,2023-12-01
+120,120,IRA,Tax Exempt,Active,2023-12-01
+121,121,Institutional,Taxable,Active,2023-12-01
+122,122,IRA,Taxable,Active,2023-12-01
+123,123,IRA,Tax Exempt,Active,2023-12-01
+124,124,Institutional,Taxable,Active,2023-12-01
+125,125,Institutional,Tax Deferred,Active,2023-12-01
+126,126,IRA,Tax Deferred,Active,2023-12-01
+127,127,Trust,Tax Exempt,Active,2023-12-01
+128,128,Institutional,Taxable,Active,2023-12-01
+129,129,IRA,Tax Deferred,Active,2023-12-01
+130,130,Institutional,Taxable,Active,2023-12-01
+131,131,Trust,Tax Exempt,Active,2023-12-01
+132,132,Institutional,Tax Deferred,Active,2023-12-01
+133,133,Trust,Tax Deferred,Active,2023-12-01
+134,134,Institutional,Taxable,Active,2023-12-01
+135,135,IRA,Tax Exempt,Active,2023-12-01
+136,136,IRA,Tax Deferred,Active,2023-12-01
+137,137,Brokerage,Tax Exempt,Active,2023-12-01
+138,138,Institutional,Tax Deferred,Active,2023-12-01
+139,139,Brokerage,Tax Exempt,Active,2023-12-01
+140,140,Brokerage,Tax Deferred,Active,2023-12-01
+141,141,Brokerage,Taxable,Active,2023-12-01
+142,142,Trust,Tax Deferred,Active,2023-12-01
+143,143,IRA,Tax Deferred,Active,2023-12-01
+144,144,Brokerage,Taxable,Active,2023-12-01
+145,145,Institutional,Tax Deferred,Active,2023-12-01
+146,146,Brokerage,Tax Deferred,Active,2023-12-01
+147,147,Brokerage,Tax Deferred,Active,2023-12-01
+148,148,Trust,Taxable,Active,2023-12-01
+149,149,Institutional,Taxable,Active,2023-12-01
+150,150,Trust,Taxable,Active,2023-12-01
+151,151,Brokerage,Tax Deferred,Active,2023-12-01
+152,152,Brokerage,Tax Exempt,Active,2023-12-01
+153,153,Trust,Taxable,Active,2023-12-01
+154,154,IRA,Taxable,Active,2023-12-01
+155,155,Trust,Tax Deferred,Active,2023-12-01
+156,156,IRA,Tax Exempt,Active,2023-12-01
+157,157,Institutional,Tax Deferred,Active,2023-12-01
+158,158,Brokerage,Taxable,Active,2023-12-01
+159,159,Brokerage,Tax Deferred,Active,2023-12-01
+160,160,IRA,Taxable,Active,2023-12-01
+161,161,Institutional,Taxable,Active,2023-12-01
+162,162,Trust,Taxable,Active,2023-12-01
+163,163,Trust,Taxable,Active,2023-12-01
+164,164,Brokerage,Taxable,Active,2023-12-01
+165,165,Institutional,Tax Exempt,Active,2023-12-01
+166,166,Institutional,Taxable,Active,2023-12-01
+167,167,Brokerage,Tax Deferred,Active,2023-12-01
+168,168,Brokerage,Tax Exempt,Active,2023-12-01
+169,169,IRA,Tax Exempt,Active,2023-12-01
+170,170,IRA,Tax Deferred,Active,2023-12-01
+171,171,Institutional,Taxable,Active,2023-12-01
+172,172,Trust,Taxable,Active,2023-12-01
+173,173,Institutional,Taxable,Active,2023-12-01
+174,174,Brokerage,Tax Exempt,Active,2023-12-01
+175,175,Trust,Taxable,Active,2023-12-01
+176,176,Brokerage,Tax Deferred,Active,2023-12-01
+177,177,Institutional,Taxable,Active,2023-12-01
+178,178,Institutional,Tax Deferred,Active,2023-12-01
+179,179,Trust,Tax Exempt,Active,2023-12-01
+180,180,Brokerage,Tax Deferred,Active,2023-12-01
+181,181,Brokerage,Tax Deferred,Active,2023-12-01
+182,182,IRA,Tax Exempt,Active,2023-12-01
+183,183,Brokerage,Tax Exempt,Active,2023-12-01
+184,184,Trust,Taxable,Active,2023-12-01
+185,185,Brokerage,Tax Deferred,Active,2023-12-01
+186,186,Trust,Tax Exempt,Active,2023-12-01
+187,187,IRA,Tax Exempt,Active,2023-12-01
+188,188,Institutional,Tax Exempt,Active,2023-12-01
+189,189,Institutional,Tax Exempt,Active,2023-12-01
+190,190,IRA,Taxable,Active,2023-12-01
+191,191,Brokerage,Tax Exempt,Active,2023-12-01
+192,192,Institutional,Taxable,Active,2023-12-01
+193,193,Trust,Taxable,Active,2023-12-01
+194,194,Brokerage,Taxable,Active,2023-12-01
+195,195,Brokerage,Tax Deferred,Active,2023-12-01
+196,196,Trust,Tax Exempt,Active,2023-12-01
+197,197,Institutional,Tax Exempt,Active,2023-12-01
+198,198,Institutional,Tax Deferred,Active,2023-12-01
+199,199,Brokerage,Tax Exempt,Active,2023-12-01
+200,200,IRA,Tax Deferred,Active,2023-12-01
+201,201,Trust,Taxable,Active,2023-12-01
+202,202,Trust,Tax Deferred,Active,2023-12-01
+203,203,Brokerage,Tax Deferred,Active,2023-12-01
+204,204,Institutional,Tax Deferred,Active,2023-12-01
+205,205,Institutional,Tax Deferred,Active,2023-12-01
+206,206,Trust,Taxable,Active,2023-12-01
+207,207,Institutional,Tax Exempt,Active,2023-12-01
+208,208,Institutional,Tax Deferred,Active,2023-12-01
+209,209,Trust,Taxable,Active,2023-12-01
+210,210,Institutional,Taxable,Active,2023-12-01
+211,211,Institutional,Tax Exempt,Active,2023-12-01
+212,212,IRA,Tax Exempt,Active,2023-12-01
+213,213,Trust,Tax Deferred,Active,2023-12-01
+214,214,Brokerage,Taxable,Active,2023-12-01
+215,215,Trust,Tax Exempt,Active,2023-12-01
+216,216,Trust,Tax Deferred,Active,2023-12-01
+217,217,Institutional,Tax Exempt,Active,2023-12-01
+218,218,Institutional,Taxable,Active,2023-12-01
+219,219,Institutional,Tax Deferred,Active,2023-12-01
+220,220,Institutional,Taxable,Active,2023-12-01
+221,221,Trust,Tax Exempt,Active,2023-12-01
+222,222,Institutional,Tax Deferred,Active,2023-12-01
+223,223,Brokerage,Taxable,Active,2023-12-01
+224,224,Institutional,Tax Deferred,Active,2023-12-01
+225,225,IRA,Taxable,Active,2023-12-01
+226,226,IRA,Tax Exempt,Active,2023-12-01
+227,227,Institutional,Taxable,Active,2023-12-01
+228,228,IRA,Taxable,Active,2023-12-01
+229,229,IRA,Tax Exempt,Active,2023-12-01
+230,230,Trust,Tax Deferred,Active,2023-12-01
+231,231,Institutional,Tax Exempt,Active,2023-12-01
+232,232,Brokerage,Tax Exempt,Active,2023-12-01
+233,233,IRA,Tax Exempt,Active,2023-12-01
+234,234,Institutional,Tax Deferred,Active,2023-12-01
+235,235,Trust,Tax Deferred,Active,2023-12-01
+236,236,Brokerage,Tax Exempt,Active,2023-12-01
+237,237,IRA,Tax Exempt,Active,2023-12-01
+238,238,Trust,Tax Deferred,Active,2023-12-01
+239,239,Trust,Tax Exempt,Active,2023-12-01
+240,240,Trust,Taxable,Active,2023-12-01
+241,241,Brokerage,Taxable,Active,2023-12-01
+242,242,IRA,Tax Deferred,Active,2023-12-01
+243,243,Institutional,Tax Exempt,Active,2023-12-01
+244,244,Brokerage,Tax Deferred,Active,2023-12-01
+245,245,Trust,Tax Exempt,Active,2023-12-01
+246,246,Institutional,Taxable,Active,2023-12-01
+247,247,Trust,Tax Exempt,Active,2023-12-01
+248,248,Institutional,Taxable,Active,2023-12-01
+249,249,Brokerage,Taxable,Active,2023-12-01
+250,250,Brokerage,Tax Deferred,Active,2023-12-01
+251,1,IRA,Tax Exempt,Active,2023-12-01
+252,2,Institutional,Taxable,Active,2023-12-01
+253,3,Trust,Tax Exempt,Active,2023-12-01
+254,4,Trust,Tax Exempt,Active,2023-12-01
+255,5,Brokerage,Tax Exempt,Active,2023-12-01
+256,6,Trust,Tax Deferred,Active,2023-12-01
+257,7,IRA,Tax Exempt,Active,2023-12-01
+258,8,IRA,Tax Deferred,Active,2023-12-01
+259,9,IRA,Taxable,Active,2023-12-01
+260,10,IRA,Taxable,Active,2023-12-01
+261,11,IRA,Tax Deferred,Active,2023-12-01
+262,12,Brokerage,Tax Deferred,Active,2023-12-01
+263,13,Trust,Tax Deferred,Active,2023-12-01
+264,14,IRA,Tax Exempt,Active,2023-12-01
+265,15,Brokerage,Taxable,Active,2023-12-01
+266,16,Trust,Tax Deferred,Active,2023-12-01
+267,17,Institutional,Tax Exempt,Active,2023-12-01
+268,18,Institutional,Tax Deferred,Active,2023-12-01
+269,19,Brokerage,Taxable,Active,2023-12-01
+270,20,Trust,Tax Exempt,Active,2023-12-01
+271,21,Brokerage,Tax Deferred,Active,2023-12-01
+272,22,Institutional,Tax Exempt,Active,2023-12-01
+273,23,Trust,Taxable,Active,2023-12-01
+274,24,IRA,Taxable,Active,2023-12-01
+275,25,Institutional,Tax Exempt,Active,2023-12-01
+276,26,Brokerage,Taxable,Active,2023-12-01
+277,27,IRA,Tax Deferred,Active,2023-12-01
+278,28,IRA,Taxable,Active,2023-12-01
+279,29,Trust,Tax Exempt,Active,2023-12-01
+280,30,IRA,Tax Deferred,Active,2023-12-01
+281,31,Trust,Taxable,Active,2023-12-01
+282,32,Trust,Taxable,Active,2023-12-01
+283,33,Trust,Taxable,Active,2023-12-01
+284,34,Trust,Tax Exempt,Active,2023-12-01
+285,35,Brokerage,Tax Exempt,Active,2023-12-01
+286,36,IRA,Tax Exempt,Active,2023-12-01
+287,37,IRA,Taxable,Active,2023-12-01
+288,38,Trust,Tax Exempt,Active,2023-12-01
+289,39,Brokerage,Taxable,Active,2023-12-01
+290,40,Brokerage,Taxable,Active,2023-12-01
+291,41,Trust,Tax Exempt,Active,2023-12-01
+292,42,IRA,Tax Exempt,Active,2023-12-01
+293,43,Institutional,Tax Exempt,Active,2023-12-01
+294,44,Brokerage,Tax Deferred,Active,2023-12-01
+295,45,Trust,Tax Exempt,Active,2023-12-01
+296,46,Trust,Tax Deferred,Active,2023-12-01
+297,47,IRA,Tax Exempt,Active,2023-12-01
+298,48,Institutional,Tax Deferred,Active,2023-12-01
+299,49,Institutional,Taxable,Active,2023-12-01
+300,50,Brokerage,Taxable,Active,2023-12-01
+301,51,Institutional,Tax Deferred,Active,2023-12-01
+302,52,Institutional,Tax Deferred,Active,2023-12-01
+303,53,IRA,Tax Deferred,Active,2023-12-01
+304,54,IRA,Tax Deferred,Active,2023-12-01
+305,55,Trust,Tax Exempt,Active,2023-12-01
+306,56,Trust,Tax Deferred,Active,2023-12-01
+307,57,IRA,Tax Deferred,Active,2023-12-01
+308,58,Brokerage,Tax Deferred,Active,2023-12-01
+309,59,IRA,Tax Deferred,Active,2023-12-01
+310,60,Brokerage,Tax Deferred,Active,2023-12-01
+311,61,Institutional,Taxable,Active,2023-12-01
+312,62,IRA,Taxable,Active,2023-12-01
+313,63,Brokerage,Tax Deferred,Active,2023-12-01
+314,64,Institutional,Tax Exempt,Active,2023-12-01
+315,65,Institutional,Taxable,Active,2023-12-01
+316,66,IRA,Tax Deferred,Active,2023-12-01
+317,67,Trust,Taxable,Active,2023-12-01
+318,68,IRA,Tax Deferred,Active,2023-12-01
+319,69,Institutional,Tax Deferred,Active,2023-12-01
+320,70,Trust,Tax Deferred,Active,2023-12-01
+321,71,Brokerage,Taxable,Active,2023-12-01
+322,72,Institutional,Tax Exempt,Active,2023-12-01
+323,73,Institutional,Taxable,Active,2023-12-01
+324,74,IRA,Tax Exempt,Active,2023-12-01
+325,75,Trust,Taxable,Active,2023-12-01
+326,76,Brokerage,Tax Deferred,Active,2023-12-01
+327,77,Institutional,Tax Exempt,Active,2023-12-01
+328,78,Institutional,Tax Deferred,Active,2023-12-01
+329,79,Brokerage,Taxable,Active,2023-12-01
+330,80,Institutional,Taxable,Active,2023-12-01
+331,81,Trust,Tax Exempt,Active,2023-12-01
+332,82,Trust,Tax Deferred,Active,2023-12-01
+333,83,Trust,Taxable,Active,2023-12-01
+334,84,Institutional,Taxable,Active,2023-12-01
+335,85,IRA,Tax Deferred,Active,2023-12-01
+336,86,Trust,Taxable,Active,2023-12-01
+337,87,Institutional,Tax Exempt,Active,2023-12-01
+338,88,Institutional,Tax Exempt,Active,2023-12-01
+339,89,Trust,Tax Exempt,Active,2023-12-01
+340,90,Brokerage,Taxable,Active,2023-12-01
+341,91,Brokerage,Tax Deferred,Active,2023-12-01
+342,92,Trust,Tax Deferred,Active,2023-12-01
+343,93,Trust,Taxable,Active,2023-12-01
+344,94,IRA,Tax Exempt,Active,2023-12-01
+345,95,Institutional,Tax Exempt,Active,2023-12-01
+346,96,Brokerage,Taxable,Active,2023-12-01
+347,97,Brokerage,Taxable,Active,2023-12-01
+348,98,Trust,Tax Deferred,Active,2023-12-01
+349,99,Institutional,Taxable,Active,2023-12-01
+350,100,IRA,Tax Deferred,Active,2023-12-01
+351,101,Trust,Taxable,Active,2023-12-01
+352,102,Institutional,Tax Exempt,Active,2023-12-01
+353,103,Trust,Tax Exempt,Active,2023-12-01
+354,104,Trust,Tax Exempt,Active,2023-12-01
+355,105,Institutional,Tax Exempt,Active,2023-12-01
+356,106,Trust,Tax Deferred,Active,2023-12-01
+357,107,Brokerage,Tax Deferred,Active,2023-12-01
+358,108,Trust,Tax Exempt,Active,2023-12-01
+359,109,Brokerage,Tax Deferred,Active,2023-12-01
+360,110,Trust,Tax Exempt,Active,2023-12-01
+361,111,Brokerage,Tax Exempt,Active,2023-12-01
+362,112,Institutional,Tax Deferred,Active,2023-12-01
+363,113,IRA,Tax Exempt,Active,2023-12-01
+364,114,Brokerage,Tax Exempt,Active,2023-12-01
+365,115,Institutional,Taxable,Active,2023-12-01
+366,116,Institutional,Taxable,Active,2023-12-01
+367,117,IRA,Taxable,Active,2023-12-01
+368,118,Brokerage,Taxable,Active,2023-12-01
+369,119,Brokerage,Tax Deferred,Active,2023-12-01
+370,120,Trust,Tax Deferred,Active,2023-12-01
+371,121,IRA,Tax Deferred,Active,2023-12-01
+372,122,IRA,Tax Deferred,Active,2023-12-01
+373,123,Institutional,Tax Exempt,Active,2023-12-01
+374,124,Brokerage,Tax Exempt,Active,2023-12-01
+375,125,IRA,Tax Exempt,Active,2023-12-01
+376,126,IRA,Tax Exempt,Active,2023-12-01
+377,127,Trust,Tax Exempt,Active,2023-12-01
+378,128,Institutional,Tax Exempt,Active,2023-12-01
+379,129,Institutional,Tax Deferred,Active,2023-12-01
+380,130,IRA,Tax Deferred,Active,2023-12-01
+381,131,Trust,Tax Exempt,Active,2023-12-01
+382,132,Trust,Tax Exempt,Active,2023-12-01
+383,133,Trust,Tax Exempt,Active,2023-12-01
+384,134,Institutional,Taxable,Active,2023-12-01
+385,135,IRA,Tax Deferred,Active,2023-12-01
+386,136,Trust,Taxable,Active,2023-12-01
+387,137,Trust,Tax Deferred,Active,2023-12-01
+388,138,IRA,Tax Exempt,Active,2023-12-01
+389,139,Institutional,Tax Deferred,Active,2023-12-01
+390,140,Institutional,Tax Deferred,Active,2023-12-01
+391,141,Trust,Tax Deferred,Active,2023-12-01
+392,142,Brokerage,Tax Exempt,Active,2023-12-01
+393,143,Institutional,Tax Deferred,Active,2023-12-01
+394,144,Trust,Taxable,Active,2023-12-01
+395,145,Trust,Taxable,Active,2023-12-01
+396,146,Trust,Tax Exempt,Active,2023-12-01
+397,147,Brokerage,Tax Deferred,Active,2023-12-01
+398,148,Institutional,Tax Exempt,Active,2023-12-01
+399,149,Trust,Tax Exempt,Active,2023-12-01
+400,150,Institutional,Taxable,Active,2023-12-01

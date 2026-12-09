@@ -1,0 +1,251 @@
+client_id,advisor_id,client_name,client_type,region,wealth_segment,risk_tolerance,client_status
+1,4,Client 001,Individual,South,Affluent,Low,Active
+2,5,Client 002,Individual,Midwest,Ultra High Net Worth,Low,Active
+3,1,Client 003,Individual,Northeast,Emerging,High,Active
+4,7,Client 004,Individual,West,Affluent,Medium,Active
+5,19,Client 005,Individual,Midwest,Affluent,High,Active
+6,14,Client 006,Individual,Northeast,Affluent,Medium,Active
+7,4,Client 007,Individual,Midwest,High Net Worth,Medium,Active
+8,20,Client 008,Individual,Midwest,Ultra High Net Worth,High,Active
+9,4,Client 009,Trust,West,Emerging,High,Active
+10,10,Client 010,Institutional,South,Affluent,High,Active
+11,3,Client 011,Individual,Northeast,High Net Worth,Low,Active
+12,8,Client 012,Institutional,West,High Net Worth,Medium,Active
+13,12,Client 013,Individual,South,Affluent,High,Active
+14,9,Client 014,Individual,Midwest,Affluent,High,Active
+15,8,Client 015,Individual,West,High Net Worth,High,Active
+16,18,Client 016,Individual,South,Emerging,Low,Active
+17,2,Client 017,Institutional,West,High Net Worth,Low,Active
+18,7,Client 018,Trust,South,Affluent,High,Active
+19,16,Client 019,Individual,West,Affluent,Medium,Active
+20,5,Client 020,Individual,South,Ultra High Net Worth,High,Active
+21,13,Client 021,Individual,Northeast,Ultra High Net Worth,Low,Active
+22,2,Client 022,Institutional,Northeast,Affluent,High,Active
+23,14,Client 023,Individual,West,Ultra High Net Worth,High,Active
+24,15,Client 024,Individual,Midwest,Emerging,High,Active
+25,18,Client 025,Institutional,South,Emerging,Medium,Active
+26,14,Client 026,Individual,Midwest,High Net Worth,High,Active
+27,6,Client 027,Individual,Midwest,High Net Worth,High,Active
+28,17,Client 028,Individual,Northeast,High Net Worth,Low,Active
+29,18,Client 029,Trust,Midwest,High Net Worth,Medium,Active
+30,1,Client 030,Individual,South,High Net Worth,Low,Active
+31,2,Client 031,Individual,Midwest,Emerging,High,Active
+32,16,Client 032,Institutional,Northeast,Affluent,High,Active
+33,16,Client 033,Trust,Northeast,High Net Worth,High,Active
+34,20,Client 034,Individual,Northeast,Affluent,High,Active
+35,10,Client 035,Individual,South,Ultra High Net Worth,High,Active
+36,15,Client 036,Individual,Northeast,Emerging,Medium,Active
+37,1,Client 037,Individual,Northeast,Affluent,Low,Active
+38,3,Client 038,Individual,Midwest,Affluent,Low,Active
+39,2,Client 039,Institutional,Midwest,Affluent,Medium,Active
+40,16,Client 040,Individual,Northeast,Ultra High Net Worth,Low,Active
+41,16,Client 041,Institutional,Northeast,Emerging,Low,Active
+42,14,Client 042,Individual,West,Ultra High Net Worth,High,Active
+43,2,Client 043,Individual,Midwest,Emerging,Medium,Active
+44,11,Client 044,Institutional,Midwest,Affluent,Low,Active
+45,7,Client 045,Individual,Northeast,Ultra High Net Worth,Low,Active
+46,9,Client 046,Individual,Midwest,Ultra High Net Worth,High,Active
+47,4,Client 047,Individual,Midwest,Emerging,Low,Active
+48,6,Client 048,Individual,West,Affluent,Medium,Active
+49,2,Client 049,Individual,Midwest,Ultra High Net Worth,Medium,Active
+50,15,Client 050,Individual,West,Affluent,Low,Active
+51,10,Client 051,Individual,Midwest,Emerging,High,Active
+52,11,Client 052,Individual,West,Affluent,Low,Active
+53,17,Client 053,Individual,Northeast,Emerging,High,Active
+54,3,Client 054,Individual,Northeast,Ultra High Net Worth,Low,Active
+55,19,Client 055,Individual,Midwest,Emerging,Medium,Active
+56,19,Client 056,Individual,South,High Net Worth,Low,Active
+57,11,Client 057,Individual,West,Affluent,High,Active
+58,10,Client 058,Individual,Midwest,Emerging,Medium,Active
+59,20,Client 059,Trust,Midwest,Emerging,High,Active
+60,7,Client 060,Individual,Northeast,High Net Worth,Low,Active
+61,8,Client 061,Individual,Northeast,Ultra High Net Worth,High,Active
+62,10,Client 062,Individual,Midwest,High Net Worth,High,Active
+63,4,Client 063,Trust,Northeast,High Net Worth,Low,Active
+64,4,Client 064,Individual,Northeast,High Net Worth,Medium,Active
+65,20,Client 065,Individual,South,Affluent,High,Active
+66,9,Client 066,Individual,South,Emerging,Low,Active
+67,14,Client 067,Institutional,Midwest,Emerging,Medium,Active
+68,5,Client 068,Individual,South,Affluent,High,Active
+69,15,Client 069,Individual,West,Emerging,Low,Active
+70,3,Client 070,Trust,Northeast,Emerging,Medium,Active
+71,19,Client 071,Individual,West,Affluent,Low,Active
+72,10,Client 072,Individual,Midwest,High Net Worth,Low,Active
+73,8,Client 073,Individual,South,Ultra High Net Worth,High,Active
+74,5,Client 074,Trust,Northeast,Affluent,Low,Active
+75,14,Client 075,Individual,South,Ultra High Net Worth,High,Active
+76,8,Client 076,Individual,Midwest,Ultra High Net Worth,Low,Active
+77,16,Client 077,Individual,West,High Net Worth,Medium,Active
+78,8,Client 078,Individual,Northeast,Ultra High Net Worth,Medium,Active
+79,9,Client 079,Institutional,South,High Net Worth,High,Active
+80,17,Client 080,Individual,South,Emerging,Low,Active
+81,9,Client 081,Individual,South,Emerging,Low,Active
+82,20,Client 082,Individual,South,Ultra High Net Worth,High,Active
+83,17,Client 083,Individual,Northeast,High Net Worth,Low,Active
+84,14,Client 084,Individual,Northeast,High Net Worth,Medium,Active
+85,3,Client 085,Trust,South,High Net Worth,High,Active
+86,4,Client 086,Individual,South,High Net Worth,High,Active
+87,14,Client 087,Individual,South,Affluent,Low,Active
+88,14,Client 088,Individual,West,Affluent,High,Active
+89,19,Client 089,Individual,Midwest,High Net Worth,Medium,Active
+90,7,Client 090,Individual,South,Ultra High Net Worth,Medium,Active
+91,15,Client 091,Individual,West,Affluent,High,Active
+92,3,Client 092,Individual,South,Emerging,Low,Active
+93,10,Client 093,Individual,Northeast,Affluent,Low,Active
+94,2,Client 094,Individual,West,Emerging,Medium,Active
+95,14,Client 095,Institutional,Northeast,Ultra High Net Worth,Medium,Active
+96,13,Client 096,Individual,Midwest,Emerging,Medium,Active
+97,8,Client 097,Individual,West,Emerging,High,Active
+98,8,Client 098,Trust,Midwest,Ultra High Net Worth,Low,Active
+99,15,Client 099,Individual,South,Ultra High Net Worth,High,Active
+100,17,Client 100,Individual,West,Affluent,High,Active
+101,16,Client 101,Individual,Northeast,High Net Worth,High,Active
+102,16,Client 102,Individual,South,Ultra High Net Worth,Low,Active
+103,10,Client 103,Individual,South,High Net Worth,High,Active
+104,3,Client 104,Individual,Northeast,Ultra High Net Worth,High,Active
+105,5,Client 105,Individual,Midwest,Ultra High Net Worth,Medium,Active
+106,11,Client 106,Individual,West,Emerging,Low,Active
+107,14,Client 107,Individual,Midwest,Ultra High Net Worth,Medium,Active
+108,1,Client 108,Trust,South,Ultra High Net Worth,Medium,Active
+109,18,Client 109,Individual,Northeast,Ultra High Net Worth,Low,Active
+110,9,Client 110,Individual,Midwest,Ultra High Net Worth,Medium,Active
+111,13,Client 111,Individual,West,Affluent,High,Active
+112,18,Client 112,Individual,West,Emerging,Low,Active
+113,14,Client 113,Individual,West,Affluent,Low,Active
+114,9,Client 114,Individual,Northeast,Ultra High Net Worth,Medium,Active
+115,11,Client 115,Institutional,West,High Net Worth,Medium,Active
+116,9,Client 116,Institutional,West,Emerging,High,Active
+117,18,Client 117,Individual,South,Affluent,High,Active
+118,3,Client 118,Institutional,Midwest,Emerging,Low,Active
+119,7,Client 119,Institutional,Northeast,Affluent,Low,Active
+120,16,Client 120,Individual,Northeast,Ultra High Net Worth,High,Active
+121,9,Client 121,Institutional,Northeast,Emerging,Low,Active
+122,10,Client 122,Individual,Midwest,High Net Worth,High,Active
+123,13,Client 123,Individual,Northeast,Emerging,High,Active
+124,8,Client 124,Individual,South,Emerging,High,Active
+125,2,Client 125,Individual,West,High Net Worth,Low,Active
+126,17,Client 126,Individual,Midwest,Ultra High Net Worth,Medium,Active
+127,4,Client 127,Individual,South,Ultra High Net Worth,High,Active
+128,5,Client 128,Individual,South,Ultra High Net Worth,Medium,Active
+129,14,Client 129,Institutional,South,High Net Worth,Low,Active
+130,3,Client 130,Individual,West,Affluent,Medium,Active
+131,19,Client 131,Individual,West,High Net Worth,Low,Active
+132,16,Client 132,Institutional,Northeast,Ultra High Net Worth,Low,Active
+133,12,Client 133,Institutional,South,High Net Worth,High,Active
+134,9,Client 134,Individual,Northeast,Emerging,Low,Active
+135,14,Client 135,Individual,Northeast,Ultra High Net Worth,High,Active
+136,16,Client 136,Individual,Midwest,Emerging,Medium,Active
+137,8,Client 137,Individual,Northeast,High Net Worth,High,Active
+138,19,Client 138,Individual,South,Ultra High Net Worth,High,Active
+139,18,Client 139,Individual,West,High Net Worth,Medium,Active
+140,9,Client 140,Individual,Northeast,High Net Worth,Low,Active
+141,18,Client 141,Trust,Northeast,Affluent,Low,Active
+142,16,Client 142,Individual,South,Emerging,Low,Active
+143,10,Client 143,Individual,Northeast,High Net Worth,Low,Active
+144,18,Client 144,Individual,Midwest,Emerging,High,Active
+145,10,Client 145,Individual,Northeast,Ultra High Net Worth,Low,Active
+146,1,Client 146,Individual,West,Ultra High Net Worth,Medium,Active
+147,11,Client 147,Individual,Midwest,High Net Worth,Medium,Active
+148,4,Client 148,Institutional,West,Ultra High Net Worth,Low,Active
+149,19,Client 149,Individual,Midwest,Affluent,Low,Active
+150,19,Client 150,Trust,Midwest,Affluent,Low,Active
+151,18,Client 151,Institutional,Northeast,Ultra High Net Worth,Medium,Active
+152,15,Client 152,Individual,West,High Net Worth,High,Active
+153,20,Client 153,Individual,Midwest,Affluent,High,Active
+154,7,Client 154,Individual,Midwest,Affluent,Low,Active
+155,6,Client 155,Individual,Northeast,Emerging,Medium,Active
+156,15,Client 156,Individual,West,High Net Worth,Low,Active
+157,8,Client 157,Individual,South,Ultra High Net Worth,Low,Active
+158,8,Client 158,Trust,Northeast,Ultra High Net Worth,Low,Active
+159,18,Client 159,Individual,Northeast,High Net Worth,Low,Active
+160,3,Client 160,Individual,South,High Net Worth,Medium,Active
+161,4,Client 161,Individual,South,Ultra High Net Worth,Medium,Active
+162,17,Client 162,Individual,West,Emerging,High,Active
+163,2,Client 163,Institutional,South,High Net Worth,Low,Active
+164,3,Client 164,Individual,Midwest,High Net Worth,High,Active
+165,2,Client 165,Institutional,Northeast,Ultra High Net Worth,High,Active
+166,15,Client 166,Trust,Northeast,Ultra High Net Worth,High,Active
+167,16,Client 167,Trust,West,High Net Worth,Medium,Active
+168,11,Client 168,Individual,Midwest,Affluent,Medium,Active
+169,14,Client 169,Individual,South,Ultra High Net Worth,High,Active
+170,2,Client 170,Individual,South,High Net Worth,Medium,Active
+171,4,Client 171,Trust,West,Emerging,High,Active
+172,18,Client 172,Individual,Midwest,Affluent,High,Active
+173,12,Client 173,Individual,West,Ultra High Net Worth,Low,Active
+174,7,Client 174,Individual,Northeast,High Net Worth,Medium,Active
+175,16,Client 175,Individual,Northeast,Affluent,Medium,Active
+176,18,Client 176,Individual,West,Emerging,Low,Active
+177,4,Client 177,Individual,Midwest,Affluent,Medium,Active
+178,10,Client 178,Individual,South,Ultra High Net Worth,Medium,Active
+179,16,Client 179,Individual,Northeast,Ultra High Net Worth,Low,Active
+180,20,Client 180,Individual,Northeast,Emerging,Medium,Active
+181,14,Client 181,Individual,South,Emerging,Medium,Active
+182,10,Client 182,Institutional,West,Affluent,Medium,Active
+183,18,Client 183,Individual,South,Ultra High Net Worth,Medium,Active
+184,11,Client 184,Institutional,Northeast,Ultra High Net Worth,Low,Active
+185,14,Client 185,Individual,West,Ultra High Net Worth,Medium,Active
+186,5,Client 186,Individual,Midwest,Affluent,High,Active
+187,19,Client 187,Individual,Midwest,Ultra High Net Worth,Low,Active
+188,17,Client 188,Trust,Midwest,Affluent,Medium,Active
+189,5,Client 189,Individual,South,High Net Worth,High,Active
+190,13,Client 190,Individual,South,Ultra High Net Worth,Medium,Active
+191,16,Client 191,Institutional,Midwest,Emerging,Low,Active
+192,10,Client 192,Trust,Midwest,Ultra High Net Worth,Low,Active
+193,4,Client 193,Individual,South,Emerging,Low,Active
+194,11,Client 194,Institutional,South,High Net Worth,Medium,Active
+195,14,Client 195,Individual,West,Affluent,Low,Active
+196,6,Client 196,Individual,West,Affluent,Medium,Active
+197,19,Client 197,Individual,West,High Net Worth,Medium,Active
+198,9,Client 198,Individual,West,High Net Worth,High,Active
+199,18,Client 199,Individual,West,High Net Worth,High,Active
+200,10,Client 200,Individual,West,High Net Worth,Medium,Active
+201,10,Client 201,Individual,West,Ultra High Net Worth,Low,Active
+202,8,Client 202,Individual,South,High Net Worth,High,Active
+203,10,Client 203,Individual,West,High Net Worth,Low,Active
+204,19,Client 204,Institutional,Midwest,Ultra High Net Worth,Medium,Active
+205,8,Client 205,Individual,South,Affluent,High,Active
+206,7,Client 206,Individual,Northeast,Emerging,High,Active
+207,2,Client 207,Individual,West,Emerging,High,Active
+208,12,Client 208,Individual,Midwest,High Net Worth,Medium,Active
+209,14,Client 209,Individual,Northeast,High Net Worth,High,Active
+210,17,Client 210,Trust,Northeast,High Net Worth,Medium,Active
+211,10,Client 211,Individual,South,Emerging,Medium,Active
+212,3,Client 212,Individual,Northeast,Ultra High Net Worth,High,Active
+213,12,Client 213,Individual,West,Emerging,Medium,Active
+214,18,Client 214,Individual,South,High Net Worth,High,Active
+215,13,Client 215,Institutional,South,Emerging,High,Active
+216,8,Client 216,Individual,South,Affluent,High,Active
+217,3,Client 217,Individual,West,High Net Worth,High,Active
+218,14,Client 218,Individual,Midwest,Emerging,Medium,Active
+219,16,Client 219,Individual,Northeast,Affluent,Medium,Active
+220,15,Client 220,Individual,West,Affluent,Medium,Active
+221,4,Client 221,Institutional,West,High Net Worth,Low,Active
+222,12,Client 222,Individual,West,Affluent,Medium,Active
+223,4,Client 223,Trust,South,High Net Worth,Low,Active
+224,13,Client 224,Individual,Midwest,Ultra High Net Worth,Low,Active
+225,7,Client 225,Individual,Midwest,Emerging,Medium,Active
+226,8,Client 226,Trust,Northeast,Emerging,High,Active
+227,7,Client 227,Individual,Northeast,High Net Worth,Low,Active
+228,20,Client 228,Individual,Northeast,Affluent,High,Active
+229,9,Client 229,Institutional,Midwest,Emerging,Low,Active
+230,1,Client 230,Individual,Northeast,High Net Worth,Low,Active
+231,6,Client 231,Individual,Northeast,Ultra High Net Worth,High,Active
+232,4,Client 232,Individual,West,Ultra High Net Worth,Medium,Active
+233,17,Client 233,Individual,West,Affluent,High,Active
+234,2,Client 234,Individual,South,Ultra High Net Worth,High,Active
+235,1,Client 235,Individual,West,Ultra High Net Worth,Medium,Active
+236,4,Client 236,Individual,West,Emerging,Low,Active
+237,11,Client 237,Individual,Midwest,Affluent,Medium,Active
+238,20,Client 238,Individual,South,Ultra High Net Worth,High,Active
+239,17,Client 239,Individual,West,Emerging,High,Active
+240,4,Client 240,Institutional,Northeast,Ultra High Net Worth,Medium,Active
+241,8,Client 241,Individual,West,Ultra High Net Worth,Medium,Active
+242,4,Client 242,Individual,South,High Net Worth,Medium,Active
+243,5,Client 243,Individual,West,Emerging,Low,Active
+244,3,Client 244,Individual,Midwest,High Net Worth,Low,Active
+245,18,Client 245,Individual,South,Emerging,Medium,Active
+246,12,Client 246,Institutional,West,Emerging,Medium,Active
+247,20,Client 247,Individual,Midwest,Affluent,Low,Active
+248,16,Client 248,Individual,Midwest,High Net Worth,High,Active
+249,12,Client 249,Individual,South,Affluent,Medium,Active
+250,18,Client 250,Trust,Midwest,High Net Worth,Low,Active

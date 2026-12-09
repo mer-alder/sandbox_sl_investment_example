@@ -1,0 +1,6 @@
+benchmark_id,benchmark_name,benchmark_category
+1,Synthetic Growth Index,Growth
+2,Synthetic Balanced Index,Balanced
+3,Synthetic Income Index,Income
+4,Synthetic Conservative Index,Conservative
+5,Synthetic Aggressive Index,Aggressive
