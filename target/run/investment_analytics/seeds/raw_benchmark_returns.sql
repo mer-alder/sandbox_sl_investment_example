@@ -1,8 +1,6 @@
  -- noqa: Should accept a string instead of a integer
     
     
-    
-        create transient table analytics.dbt_malder.raw_benchmark_returns (BENCHMARK_ID number(38,0),RETURN_DATE date,DAILY_RETURN number(24,8),INDEX_LEVEL number(24,8))
     ;
     -- dbt seed --
     
